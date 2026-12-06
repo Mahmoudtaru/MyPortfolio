@@ -260,8 +260,24 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
     }
   }, { threshold: .12 });
 
+  const nextRevealTime = new WeakMap();
+  const revealStep = new IntersectionObserver((entries, observer) => {
+    for (const { target, intersectionRatio } of entries) {
+      if (intersectionRatio < .2) continue;
+      const group = target.parentElement;
+      const now = performance.now();
+      const revealAt = Math.max(now, nextRevealTime.get(group) ?? now);
+      nextRevealTime.set(group, revealAt + 360);
+      setTimeout(() => target.classList.add('is-revealed'), revealAt - now);
+      observer.unobserve(target);
+    }
+  }, { rootMargin: '-48px 0px -56px', threshold: .2 });
+
   document.documentElement.classList.add('motion-ready');
-  for (const item of document.querySelectorAll('[data-reveal], [data-reveal-title], [data-reveal-brands], [data-reveal-step]')) {
+  for (const item of document.querySelectorAll('[data-reveal]:not([data-reveal-step]), [data-reveal-title]')) {
     reveal.observe(item);
+  }
+  for (const step of document.querySelectorAll('[data-reveal-step]')) {
+    revealStep.observe(step);
   }
 }
