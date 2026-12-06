@@ -290,6 +290,9 @@ html[lang="ar"] .proof dt { letter-spacing: normal; }
 .footer-main h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); }
 .footer-main p { max-width: 47ch; margin: .6rem auto 0; color: #dbebe1; }
 .footer-main .contact-actions { display: grid; width: min(100%, 22rem); }
+.contact-actions .button, .cv-action { gap: .65rem; }
+.icon-definitions { position: absolute; overflow: hidden; pointer-events: none; }
+.link-icon { display: block; flex: none; width: 1.2rem; height: 1.2rem; }
 
 .footer-meta {
   margin-block-start: 2rem;
@@ -424,6 +427,7 @@ html[lang="ar"] .proof dt { letter-spacing: normal; }
   padding-block-start: .55rem;
   margin-block: .3rem .45rem;
   border-block-start: 1px solid var(--rule);
+  text-align: center;
 }
 
 .work-role .work-role-label {
@@ -435,14 +439,14 @@ html[lang="ar"] .proof dt { letter-spacing: normal; }
 
 .work-role ul {
   margin: 0;
-  padding-inline-start: 1rem;
+  padding: 0;
+  list-style: none;
   color: var(--muted);
   font-size: .88rem;
   line-height: 1.5;
 }
 
-.work-role li + li { margin-block-start: .2rem; }
-.work-role li::marker { color: var(--green); }
+.work-role li + li { margin-block-start: .35rem; }
 .project-folder { margin-block-start: .55rem; font-size: .8rem; min-height: 34px; }
 
 .skills-section {
@@ -462,9 +466,10 @@ html[lang="ar"] .proof dt { letter-spacing: normal; }
   flex-direction: column;
   gap: .8rem;
   padding: clamp(1.1rem, 2.3vw, 1.55rem);
+  text-align: center;
 }
 
-.skill h3 { font-size: clamp(1.14rem, 2vw, 1.45rem); text-align: center; }
+.skill h3 { font-size: clamp(1.14rem, 2vw, 1.45rem); }
 .skill p { color: var(--muted); line-height: 1.65; }
 .skill .skill-examples {
   margin-block-start: auto;
@@ -786,7 +791,8 @@ html[dir="rtl"] .hero-portrait::before { inset: 10px 10px -9px -9px; }
   content: "";
 }
 
-.timeline-date { color: var(--green); font-size: .82rem; font-weight: 800; }
+.timeline-date { color: var(--green); font-size: .82rem; font-weight: 800; text-align: center; }
+.timeline-detail { text-align: center; }
 .timeline-detail h3 { font-size: 1.2rem; }
 .timeline-role { margin-block-start: .19rem; color: var(--green); font-weight: 700; }
 .timeline-detail p:not(.timeline-role) { margin-block-start: .30rem; color: var(--muted); font-size: .88rem; }
@@ -1219,7 +1225,8 @@ html[dir="rtl"] .reel-progress span { transform-origin: right center; }
 
 .job-responsibilities {
   margin: 0;
-  padding-inline-start: 1rem;
+  padding: 0;
+  list-style: none;
   color: var(--muted);
   font-size: .88rem;
 }
@@ -1229,6 +1236,7 @@ html[dir="rtl"] .reel-progress span { transform-origin: right center; }
 .job-skills {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: .34rem;
   padding: 0;
   margin: .28rem 0 0;
@@ -1449,7 +1457,7 @@ html[dir="rtl"] .reel-progress span { transform-origin: right center; }
   .timeline-date { font-size: .88rem; }
   .timeline-detail h3 { font-size: 1.25rem; }
   .job-scope-label { font-size: .94rem; }
-  .job-responsibilities { padding-inline-start: 1rem; font-size: .97rem; }
+  .job-responsibilities { font-size: .97rem; }
   .job-skills li { font-size: .83rem; }
 
   .site-footer { padding-block: 2.1rem 4rem; }
