@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="styles.css?v=portfolio-contact-v1" rel="stylesheet"/>
+<link href="styles.css?v=portfolio-cv-preview-v1" rel="stylesheet"/>
 <!-- Structured Data (Schema.org Person) -->
 <script type="application/ld+json">
 {
@@ -76,7 +76,6 @@
 </head>
 <body id="home">
   <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
-    <symbol id="icon-cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10z"/><path d="M13 3v7h7M8 14h8m-8 3h5"/></symbol>
     <symbol id="icon-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4.5 7 7.5 6 7.5-6"/></symbol>
     <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M12.05 2.01a9.83 9.83 0 0 0-8.44 14.9L2.2 22l5.27-1.38A9.83 9.83 0 1 0 12.05 2Zm0 1.72a8.11 8.11 0 0 1 0 16.22c-1.4 0-2.76-.36-3.97-1.03l-.29-.17-3.13.82.84-3.04-.19-.31a8.1 8.1 0 0 1 6.74-12.49Zm-3.18 3.7a.95.95 0 0 0-.7.33c-.24.25-.91.91-.91 2.21 0 1.31.95 2.56 1.08 2.74.13.17 1.87 2.96 4.61 4.03.65.25 1.15.41 1.55.51.65.19 1.23.17 1.69.1.52-.08 1.6-.66 1.83-1.29.22-.63.22-1.16.15-1.28-.07-.1-.24-.17-.5-.3-.27-.13-1.6-.79-1.84-.87-.25-.09-.43-.13-.6.13-.18.26-.7.87-.86 1.05-.15.18-.31.2-.58.07-.26-.13-1.12-.41-2.13-1.31-.79-.7-1.32-1.56-1.47-1.83-.16-.27-.02-.41.12-.55.12-.12.27-.31.4-.46.13-.16.17-.27.26-.44.09-.18.05-.34-.02-.47-.07-.13-.6-1.45-.82-1.99-.22-.52-.44-.45-.6-.46l-.52-.01Z"/></symbol>
     <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 2H3.55C2.7 2 2 2.68 2 3.52v16.96c0 .84.7 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52C22 2.68 21.31 2 20.45 2ZM8 19H5V9.5h3V19ZM6.5 8.2a1.73 1.73 0 1 1 0-3.46 1.73 1.73 0 0 1 0 3.46ZM19 19h-3v-4.62c0-1.1-.02-2.53-1.54-2.53-1.54 0-1.78 1.2-1.78 2.45V19h-3V9.5h2.87v1.3h.04a3.16 3.16 0 0 1 2.84-1.56c3.03 0 3.57 1.99 3.57 4.57V19Z"/></symbol>
@@ -122,6 +121,7 @@
           <div class="hero-portrait">
             <img src="assets/mahmoud-harb.jpg" alt="Mahmoud Harb" width="800" height="800" fetchpriority="high">
           </div>
+          <a class="button hero-cv" href="https://drive.google.com/file/d/1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl/view?usp=sharing" data-cv-preview="Mahmoud Harb – CV" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog"><span class="hero-cv-mark" aria-hidden="true"><svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 6.25C9.5 4.25 6.2 4 3 5.25v13.5c3.2-1.25 6.5-1 9 1 2.5-2 5.8-2.25 9-1V5.25c-3.2-1.25-6.5-1-9 1Zm0 0v13.5"/><path d="M6 8.75a6 6 0 0 1 3 .5m6 0a6 6 0 0 1 3-.5"/></svg></span><span>Preview CV</span></a>
         </div>
       </div>
     </section>
@@ -492,9 +492,6 @@
         <div class="about-copy">
           <h2 id="about-heading" data-reveal-title>Experience</h2>
           <p data-reveal>My background in dentistry taught me to research carefully and make technical ideas easier to follow.</p>
-          <div class="section-action">
-            <a class="button button-outline cv-action" href="https://drive.google.com/file/d/1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl/view?usp=sharing" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-cv"></use></svg><span>View CV</span></a>
-          </div>
         </div>
         <ol class="timeline">
             <li class="timeline-entry" data-reveal data-reveal-step>
@@ -628,7 +625,6 @@
           <p data-reveal>Get in touch about a content project, team training or AI consulting.</p>
         </div>
         <div class="actions contact-actions">
-          <a class="button button-ghost" href="https://drive.google.com/file/d/1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl/view?usp=sharing" id="footer-cv" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-cv"></use></svg><span>View CV</span></a>
           <a class="button button-light" href="mailto:mahmoud18harb08@gmail.com"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-email"></use></svg><span>Send me an email</span></a>
           <a class="button button-ghost" href="https://api.whatsapp.com/send?phone=201157487804" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg><span>WhatsApp</span></a>
           <a class="button button-ghost" href="https://www.linkedin.com/in/mahmoud-harb-ui1808ux/" target="_blank" rel="noopener noreferrer"><svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a>
@@ -653,7 +649,7 @@
     <div class="video-shell">
       <header class="video-header">
         <h2 id="video-title">Watch video</h2>
-        <button class="video-close" type="button" data-video-close aria-label="Close video"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+        <button class="video-close" type="button" data-video-close aria-label="Close preview"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
       </header>
       <div class="video-screen" data-video-screen></div>
       <div class="video-actions">
@@ -662,6 +658,6 @@
       </div>
     </div>
   </dialog>
-  <script src="script.js?v=portfolio-cards-20261207" defer></script>
+  <script src="script.js?v=portfolio-cv-preview-v1" defer></script>
 </body>
 </html>

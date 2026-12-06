@@ -75,7 +75,7 @@ function getDrivePreview(href) {
   return file ? `https://drive.google.com/file/d/${file[1]}/preview` : null;
 }
 
-function openVideo(event) {
+function openDrivePreview(event) {
   const link = event.currentTarget;
   if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 
@@ -84,8 +84,10 @@ function openVideo(event) {
   event.preventDefault();
   opener = link;
 
-  const title = link.dataset.videoTitle;
+  const cvTitle = link.dataset.cvPreview;
+  const title = cvTitle ?? link.dataset.videoTitle;
   const folder = link.closest('.project')?.querySelector('.project-files');
+  player.classList.toggle('is-cv-preview', Boolean(cvTitle));
   videoTitle.textContent = title;
   originalLink.href = link.href;
   projectLink.hidden = !folder;
@@ -97,8 +99,10 @@ function openVideo(event) {
 
   const iframe = document.createElement('iframe');
   iframe.title = title;
-  iframe.allow = 'fullscreen; picture-in-picture; encrypted-media';
-  iframe.allowFullscreen = true;
+  if (!cvTitle) {
+    iframe.allow = 'fullscreen; picture-in-picture; encrypted-media';
+    iframe.allowFullscreen = true;
+  }
   iframe.referrerPolicy = 'strict-origin-when-cross-origin';
   iframe.src = preview;
   videoScreen.replaceChildren(iframe);
@@ -108,8 +112,8 @@ function openVideo(event) {
   closeVideo.focus();
 }
 
-for (const link of document.querySelectorAll('[data-video-title]')) {
-  link.addEventListener('click', openVideo);
+for (const link of document.querySelectorAll('[data-video-title], [data-cv-preview]')) {
+  link.addEventListener('click', openDrivePreview);
 }
 
 closeVideo.addEventListener('click', () => player.close());
@@ -119,7 +123,9 @@ player.addEventListener('click', event => {
 });
 
 player.addEventListener('close', () => {
+  if (player.open) return;
   videoScreen.replaceChildren();
+  player.classList.remove('is-cv-preview');
   opener?.focus({ preventScroll: true });
   opener = undefined;
 });
