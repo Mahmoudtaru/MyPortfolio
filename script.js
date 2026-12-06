@@ -15,6 +15,7 @@ let updateScheduled = false;
 
 function updateCurrentSection() {
   updateScheduled = false;
+  updatePortfolioMotion();
   const threshold = header.offsetHeight + Math.min(120, window.innerHeight * 0.15);
   let active = sectionLinks[0];
 
@@ -122,3 +123,127 @@ player.addEventListener('close', () => {
   opener?.focus({ preventScroll: true });
   opener = undefined;
 });
+
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const wideMotion = matchMedia('(min-width: 800px) and (prefers-reduced-motion: no-preference)');
+const reelStory = document.querySelector('.reel-story');
+const reelStage = reelStory.querySelector('.reel-stage');
+const reelViewport = reelStory.querySelector('.reel-viewport');
+const reelTrack = reelViewport.querySelector('.reel-grid');
+const reelControls = reelStory.querySelector('.reel-controls');
+const reelPrev = reelControls.querySelector('[data-reel-prev]');
+const reelNext = reelControls.querySelector('[data-reel-next]');
+const reelProgress = reelControls.querySelector('.reel-progress span');
+const timeline = document.querySelector('.timeline');
+const reelDirection = document.documentElement.dir === 'rtl' ? -1 : 1;
+const motionSpacing = 14;
+let reelRange = 0;
+
+const clamp = (value, minimum, maximum) => Math.min(Math.max(value, minimum), maximum);
+const reelStart = () => scrollY + reelStory.getBoundingClientRect().top - header.offsetHeight - motionSpacing;
+const getReelPosition = () => clamp(reelViewport.scrollLeft * reelDirection, 0, reelRange);
+
+function updateReelControls() {
+  const position = getReelPosition();
+  reelPrev.disabled = position <= 1;
+  reelNext.disabled = position >= reelRange - 1;
+  reelProgress.style.scale = reelRange ? `${position / reelRange} 1` : '0 1';
+}
+
+function updatePortfolioMotion() {
+  if (reelStory.classList.contains('is-pinned')) {
+    const target = clamp(scrollY - reelStart(), 0, reelRange);
+    if (Math.abs(getReelPosition() - target) > .5) {
+      reelViewport.scrollLeft = reelDirection * target;
+    }
+  }
+
+  if (!reducedMotion.matches) {
+    const bounds = timeline.getBoundingClientRect();
+    const ratio = clamp((innerHeight * .72 - bounds.top) / bounds.height, 0, 1);
+    timeline.style.setProperty('--timeline-fill', `${ratio * 100}%`);
+  }
+
+  if (!reelControls.hidden) updateReelControls();
+}
+
+function measureReelStory() {
+  reelRange = Math.max(0, reelViewport.scrollWidth - reelViewport.clientWidth);
+  reelControls.hidden = reelRange <= 1;
+  const pinTop = header.offsetHeight + motionSpacing;
+  const stageHeight = reelStage.offsetHeight;
+  const canPin = wideMotion.matches && reelRange > 1 && stageHeight + pinTop + motionSpacing < innerHeight;
+
+  reelStory.style.setProperty('--reel-top', `${pinTop}px`);
+  reelStory.style.setProperty('--reel-stage-height', `${stageHeight}px`);
+  reelStory.style.setProperty('--reel-distance', `${reelRange}px`);
+  reelStory.classList.toggle('is-pinned', canPin);
+  scheduleSectionUpdate();
+}
+
+function moveReels(position, behavior = reducedMotion.matches ? 'instant' : 'smooth') {
+  const target = clamp(position, 0, reelRange);
+  if (reelStory.classList.contains('is-pinned')) {
+    window.scrollTo({ top: reelStart() + target, behavior });
+  } else {
+    reelViewport.scrollTo({ left: target * reelDirection, behavior });
+  }
+}
+
+function stepReels(direction) {
+  const cardWidth = reelTrack.firstElementChild.getBoundingClientRect().width;
+  const gap = Number.parseFloat(getComputedStyle(reelTrack).columnGap) || 0;
+  moveReels(getReelPosition() + direction * (cardWidth + gap));
+}
+
+reelPrev.addEventListener('click', () => stepReels(-1));
+reelNext.addEventListener('click', () => stepReels(1));
+reelViewport.addEventListener('scroll', updateReelControls, { passive: true });
+
+reelViewport.addEventListener('keydown', event => {
+  if (event.target !== reelViewport) return;
+  const directions = { ArrowRight: reelDirection, ArrowLeft: -reelDirection };
+  if (event.key in directions) {
+    event.preventDefault();
+    stepReels(directions[event.key]);
+  } else if (event.key === 'Home' || event.key === 'End') {
+    event.preventDefault();
+    moveReels(event.key === 'Home' ? 0 : reelRange);
+  }
+});
+
+reelViewport.addEventListener('focusin', event => {
+  if (event.target === reelViewport || !reelStory.classList.contains('is-pinned')) return;
+  const card = event.target.closest('.reel');
+  if (!card) return;
+
+  const viewport = reelViewport.getBoundingClientRect();
+  const bounds = card.getBoundingClientRect();
+  const adjustment = bounds.left < viewport.left
+    ? bounds.left - viewport.left
+    : Math.max(0, bounds.right - viewport.right);
+  const target = getReelPosition() + adjustment * reelDirection;
+  if (Math.abs(clamp(scrollY - reelStart(), 0, reelRange) - target) > 1) {
+    moveReels(target, 'instant');
+  }
+});
+
+const reelResize = new ResizeObserver(measureReelStory);
+reelResize.observe(reelStage);
+reelResize.observe(header);
+wideMotion.addEventListener('change', measureReelStory);
+window.addEventListener('resize', measureReelStory);
+measureReelStory();
+
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const reveal = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('is-revealed');
+      reveal.unobserve(entry.target);
+    }
+  }, { threshold: .12 });
+
+  document.documentElement.classList.add('motion-ready');
+  for (const item of document.querySelectorAll('[data-reveal]')) reveal.observe(item);
+}
