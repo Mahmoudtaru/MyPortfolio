@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="../styles.css?v=portfolio-motion-20261206" rel="stylesheet"/>
+<link href="../styles.css?v=portfolio-readability-20261206" rel="stylesheet"/>
 <!-- Structured Data (Schema.org Person) -->
 <script type="application/ld+json">
 {
@@ -75,7 +75,11 @@
 </head>
 <body id="home">
   <div class="site-intro" aria-hidden="true">
-    <div class="intro-lockup"><span>محمود حرب</span><i></i></div>
+    <div class="intro-lockup">
+      <span>محمود حرب</span>
+      <p class="intro-title">صانع محتوى <span>محاضر ومستشار في تطبيقات الذكاء الاصطناعي</span></p>
+      <i></i>
+    </div>
   </div>
   <a class="skip-link" href="#main">انتقل للمحتوى</a>
   <header class="site-header">
@@ -94,8 +98,6 @@
     <section class="hero" aria-labelledby="name">
       <div class="wrap hero-layout">
         <div class="hero-copy">
-          <p class="availability">متاح للشغل عن بُعد من أي مكان</p>
-          <p class="work-modes">فريلانس · دوام جزئي · دوام كامل</p>
           <h1 id="name">محمود حرب</h1>
           <p class="professional-title"><strong>صانع محتوى</strong><span>محاضر ومستشار في تطبيقات الذكاء الاصطناعي</span></p>
           <p class="hero-description">ببحث وبكتب محتوى ومقالات وسكريبتات، وبنتج فيديوهات بالـAI. وبعلّم الناس إزاي تستخدم الذكاء الاصطناعي في شغلها من خلال التدريب والاستشارات الفردية.</p>
@@ -118,27 +120,29 @@
         <div><dt><bdi>300+</bdi></dt><dd>متدرب في تطبيقات الذكاء الاصطناعي</dd></div>
         <div><dt>٤ سنين</dt><dd>خبرة مع الذكاء الاصطناعي التوليدي</dd></div>
       </dl>
-    </div>
-
-    <section class="brand-section" aria-labelledby="brands-heading">
-      <div class="wrap">
-        <h2 id="brands-heading">براندات اشتغلت معاها</h2>
-        <ul class="brand-list" aria-label="نماذج الشغل حسب البراند">
-          <li><a href="#shiny-white" lang="en">Shiny White</a></li>
-          <li><a href="#glossa" lang="en">Glossa</a></li>
-          <li><a href="#akka" lang="en">AKKA</a></li>
-          <li><a href="#doys" lang="en">DOYS</a></li>
-          <li><a href="#ikaf" lang="en">IKAF</a></li>
-          <li><a href="#vessel-globe" lang="en">Vessel Globe</a></li>
-          <li><a href="#tadawi" lang="en">Tadawi</a></li>
-          <li><a href="#marshmallow" lang="en">Marshmallow</a></li>
-        </ul>
+      <div class="wrap work-status" data-reveal>
+        <p class="availability">متاح للشغل عن بُعد من أي مكان</p>
+        <p class="work-modes">فريلانس · دوام جزئي · دوام كامل</p>
       </div>
-    </section>
+    </div>
 
     <section class="section work" id="work" aria-labelledby="work-heading">
       <div class="wrap">
-        <h2 id="work-heading">أعمال مختارة</h2>
+        <h2 id="work-heading" data-reveal-title>أعمال مختارة</h2>
+
+        <nav class="brand-index" aria-labelledby="brands-heading">
+          <h3 id="brands-heading" data-reveal-title>براندات اشتغلت معاها</h3>
+          <ul class="brand-list" data-reveal-brands>
+            <li><a href="#shiny-white" lang="en">Shiny White</a></li>
+            <li><a href="#glossa" lang="en">Glossa</a></li>
+            <li><a href="#akka" lang="en">AKKA</a></li>
+            <li><a href="#doys" lang="en">DOYS</a></li>
+            <li><a href="#ikaf" lang="en">IKAF</a></li>
+            <li><a href="#vessel-globe" lang="en">Vessel Globe</a></li>
+            <li><a href="#tadawi" lang="en">Tadawi</a></li>
+            <li><a href="#marshmallow" lang="en">Marshmallow</a></li>
+          </ul>
+        </nav>
 
         <article class="reel-showcase" id="shiny-white">
           <div class="reel-story">
@@ -146,8 +150,8 @@
               <div class="showcase-intro">
                 <img src="../assets/work/shiny-white.webp" alt="" width="240" height="169" loading="lazy">
                 <div>
-                  <h3>السرد الطبي في Shiny White</h3>
-                  <p>حوّلت حالات أسنان معقّدة لقصص قصيرة الناس تقدر تتابعها. كل ريل موضّح دوري فيه، من الكتابة للمشاهد والمونتاج.</p>
+                  <h3 data-reveal-title>السرد الطبي في Shiny White</h3>
+                  <p data-reveal>حوّلت حالات أسنان معقّدة لقصص قصيرة الناس تقدر تتابعها. كل ريل موضّح دوري فيه، من الكتابة للمشاهد والمونتاج.</p>
                 </div>
               </div>
               <div class="reel-viewport" id="shiny-reels" tabindex="0" aria-label="فيديوهات Shiny White">
@@ -157,7 +161,14 @@
                   <div class="reel-info">
                     <strong class="reel-metric"><bdi>40M+</bdi> <small>مشاهدة</small></strong>
                     <h4>إعادة تأهيل الفم في ساعتين</h4>
-                    <p>السكريبت والكابشن ومشاهد بالـAI</p>
+                    <div class="work-role">
+                      <p class="work-role-label">دوري في الفيديو</p>
+                      <ul>
+                        <li>كتبت سكريبت حالة إعادة تأهيل الفم بالكامل.</li>
+                        <li>كتبت كابشن الريل.</li>
+                        <li>عملت المشاهد الإضافية بالـAI.</li>
+                      </ul>
+                    </div>
                     <a href="https://www.instagram.com/reel/DV_U5z1jWoQ/" target="_blank" rel="noopener noreferrer" class="button button-outline reel-link">شوف على إنستجرام</a>
                   </div>
                 </article>
@@ -166,7 +177,14 @@
                   <div class="reel-info">
                     <strong class="reel-metric"><bdi>23M+</bdi> <small>مشاهدة</small></strong>
                     <h4>ليه مستشفى أسنان؟</h4>
-                    <p>السكريبت والكابشن ومشاهد بالـAI</p>
+                    <div class="work-role">
+                      <p class="work-role-label">دوري في الفيديو</p>
+                      <ul>
+                        <li>كتبت سكريبت يشرح فكرة مستشفى الأسنان.</li>
+                        <li>كتبت كابشن الريل.</li>
+                        <li>عملت المشاهد الإضافية بالـAI.</li>
+                      </ul>
+                    </div>
                     <a href="https://www.instagram.com/reel/DWJBw4IjeYD/" target="_blank" rel="noopener noreferrer" class="button button-outline reel-link">شوف على إنستجرام</a>
                   </div>
                 </article>
@@ -175,7 +193,14 @@
                   <div class="reel-info">
                     <strong class="reel-metric"><bdi>12M+</bdi> <small>مشاهدة للريل الأصلي على إنستجرام</small></strong>
                     <h4>صداع وطقطقة في الفك</h4>
-                    <p>السكريبت والكابشن ومشاهد بالـAI</p>
+                    <div class="work-role">
+                      <p class="work-role-label">دوري في الفيديو</p>
+                      <ul>
+                        <li>كتبت سكريبت يربط الأعراض بحالة الأسنان.</li>
+                        <li>كتبت كابشن الريل.</li>
+                        <li>عملت المشاهد الإضافية بالـAI.</li>
+                      </ul>
+                    </div>
                     <a href="https://www.instagram.com/reel/DZa8bceiqEs/" target="_blank" rel="noopener noreferrer" class="button button-outline reel-link">شوف على إنستجرام</a>
                   </div>
                 </article>
@@ -184,7 +209,14 @@
                   <div class="reel-info">
                     <strong class="reel-metric"><bdi>9M+</bdi> <small>مشاهدة</small></strong>
                     <h4>من الألم للابتسامة</h4>
-                    <p>الفكرة والسكريبت والمشاهد والصوت والمونتاج</p>
+                    <div class="work-role">
+                      <p class="work-role-label">دوري في الفيديو</p>
+                      <ul>
+                        <li>طوّرت فكرة الفيديو وكتبت السكريبت.</li>
+                        <li>صمّمت المشاهد ونفّذت الفيديو بالكامل بالـAI.</li>
+                        <li>اشتغلت على التعليق الصوتي والمونتاج النهائي.</li>
+                      </ul>
+                    </div>
                     <a href="https://www.instagram.com/reel/DaA4KxXFO-6/" target="_blank" rel="noopener noreferrer" class="button button-outline reel-link">شوف على إنستجرام</a>
                   </div>
                 </article>
@@ -193,7 +225,14 @@
                   <div class="reel-info">
 
                     <h4>كابوس في كوباية</h4>
-                    <p>حكايات تحت البنج · الحلقة الأولى</p>
+                    <p class="reel-context">حكايات تحت البنج · الحلقة الأولى</p>
+                    <div class="work-role">
+                      <p class="work-role-label">دوري في الفيديو</p>
+                      <ul>
+                        <li>اشتغلت على صياغة محتوى الحلقة.</li>
+                        <li>حضّرت أفكار مشاهد الـAI للجزء الأول من الحكاية.</li>
+                      </ul>
+                    </div>
                     <a href="https://www.instagram.com/reel/DdPXJDYk1cg/" target="_blank" rel="noopener noreferrer" class="button button-outline reel-link">شوف على إنستجرام</a>
                   </div>
                 </article>
@@ -208,7 +247,7 @@
           </div>
         </article>
 
-        <h3 class="project-heading">مشاريع البراندات</h3>
+        <h3 class="project-heading" data-reveal-title>مشاريع البراندات</h3>
         <div class="project-grid">
           <article data-reveal class="project" id="glossa">
             <a class="project-cover" data-video-title="Glossa" href="https://drive.google.com/file/d/1laVNaLtO4bc62RuRtVLjo7PbvvS7RuDC/view" target="_blank" rel="noopener noreferrer" aria-label="شوف الفيديو — Glossa">
@@ -219,7 +258,14 @@
               <h4 lang="en" dir="ltr">Glossa</h4>
               <span class="project-company" lang="en" dir="ltr">Shiny Pharma</span>
               <p class="project-type">فيديوهات منتجات عناية بالأسنان</p>
-              <p class="project-role"><strong>دوري</strong> الإخراج الإبداعي والستوري بورد ومشاهد الـAI والمونتاج.</p>
+              <div class="work-role">
+                <p class="work-role-label">دوري في المشروع</p>
+                <ul>
+                  <li>طوّرت الأفكار وحددت الاتجاه البصري لفيديوهات المنتجات.</li>
+                  <li>رتّبت اللقطات في ستوري بورد ونفّذت المشاهد بالـAI.</li>
+                  <li>عملت المونتاج وجهّزت الفيديوهات للسوشيال ومؤتمرات الأسنان.</li>
+                </ul>
+              </div>
               <div class="project-actions">
                 <details class="film-list">
                   <summary>كل الفيديوهات (9)</summary>
@@ -248,7 +294,14 @@
               <h4 lang="en" dir="ltr">AKKA</h4>
 
               <p class="project-type">إعلان لباقة منتجات تجميل</p>
-              <p class="project-role"><strong>دوري</strong> الفكرة والكتابة والسكريبت وإنتاج الفيديو بالـAI.</p>
+              <div class="work-role">
+                <p class="work-role-label">دوري في المشروع</p>
+                <ul>
+                  <li>طوّرت أفكار إعلانات باقات التجميل.</li>
+                  <li>كتبت النصوص الإعلانية وسكريبتات الفيديوهات.</li>
+                  <li>حضّرت الستوري بورد ونفّذت المشاهد بالـAI وعملت المونتاج.</li>
+                </ul>
+              </div>
               <div class="project-actions">
                 <details class="film-list">
                   <summary>كل الفيديوهات (10)</summary>
@@ -278,7 +331,14 @@
               <h4 lang="en" dir="ltr">DOYS</h4>
 
               <p class="project-type">فيديو لمنتجات العناية الشخصية</p>
-              <p class="project-role"><strong>دوري</strong> صياغة قصة المنتج والستوري بورد وإنتاج الفيديو بالـAI.</p>
+              <div class="work-role">
+                <p class="work-role-label">دوري في المشروع</p>
+                <ul>
+                  <li>طوّرت أفكار مبنية على روتين العناية بالشعر والعناية الشخصية.</li>
+                  <li>رتّبت عرض المنتجات واللقطات في ستوري بورد.</li>
+                  <li>نفّذت المشاهد بالـAI وعملت مونتاج الفيديوهات.</li>
+                </ul>
+              </div>
               <div class="project-actions">
                 <details class="film-list">
                   <summary>كل الفيديوهات (4)</summary>
@@ -302,7 +362,14 @@
               <h4 lang="en" dir="ltr">IKAF</h4>
 
               <p class="project-type">فيديو منتج لبراند ملابس</p>
-              <p class="project-role"><strong>دوري</strong> الإخراج الإبداعي والستوري بورد ومشاهد الـAI والمونتاج.</p>
+              <div class="work-role">
+                <p class="work-role-label">دوري في المشروع</p>
+                <ul>
+                  <li>طوّرت الأفكار وحددت الاتجاه البصري للإعلانات.</li>
+                  <li>جهّزت شيتات المنتجات والستوري بورد لكل قطعة معروضة.</li>
+                  <li>نفّذت المشاهد بالـAI وعملت المونتاج والتسليم النهائي.</li>
+                </ul>
+              </div>
               <div class="project-actions">
                 <details class="film-list">
                   <summary>كل الفيديوهات (5)</summary>
@@ -327,7 +394,12 @@
               <h4 lang="en" dir="ltr">Vessel Globe</h4>
 
               <p class="project-type">فيديو للبراند</p>
-              <p class="project-role"><strong>دوري</strong> إنتاج الفيديو بالـAI.</p>
+              <div class="work-role">
+                <p class="work-role-label">دوري في المشروع</p>
+                <ul>
+                  <li>نفّذت فيديو البراند بالـAI.</li>
+                </ul>
+              </div>
               <div class="project-actions">
                 <a class="button button-outline project-folder" href="https://drive.google.com/file/d/1NvZGKfn_UsLbMStkiCZSVcwWAz4bBumJ/view" data-video-title="Vessel Globe" target="_blank" rel="noopener noreferrer">شوف الفيديو</a>
                 <a class="button button-file project-folder project-files" href="https://drive.google.com/drive/folders/1lPPnEO0UVu0hbN4AUAVjbvFYiH1eqIor?usp=sharing" target="_blank" rel="noopener noreferrer">ملفات المشروع</a>
@@ -343,7 +415,12 @@
               <h4 lang="en" dir="ltr">Tadawi</h4>
 
               <p class="project-type">فيديو للبراند</p>
-              <p class="project-role"><strong>دوري</strong> إنتاج الفيديو بالـAI.</p>
+              <div class="work-role">
+                <p class="work-role-label">دوري في المشروع</p>
+                <ul>
+                  <li>نفّذت فيديوهين للبراند بالـAI.</li>
+                </ul>
+              </div>
               <div class="project-actions">
                 <details class="film-list">
                   <summary>كل الفيديوهات (2)</summary>
@@ -365,7 +442,14 @@
               <h4 lang="en" dir="ltr">Marshmallow</h4>
 
               <p class="project-type">فيديو منتج</p>
-              <p class="project-role"><strong>دوري</strong> تصوّر المنتج والستوري بورد وإنتاج الفيديو بالـAI.</p>
+              <div class="work-role">
+                <p class="work-role-label">دوري في المشروع</p>
+                <ul>
+                  <li>حددت الشكل البصري للمنتج في الفيديو.</li>
+                  <li>رتّبت اللقطات في ستوري بورد.</li>
+                  <li>نفّذت الفيديو بالـAI.</li>
+                </ul>
+              </div>
               <div class="project-actions">
                 <a class="button button-outline project-folder" href="https://drive.google.com/file/d/1SMFYEjmXcnyNkLaSMSDMXFORs9Vs5tUn/view" data-video-title="Marshmallow" target="_blank" rel="noopener noreferrer">شوف الفيديو</a>
                 <a class="button button-file project-folder project-files" href="https://drive.google.com/drive/folders/1zG_4KkHT0BI2erVSdu_TEsdTIrKlQgpp?usp=sharing" target="_blank" rel="noopener noreferrer">ملفات المشروع</a>
@@ -379,7 +463,7 @@
 
     <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
       <div class="wrap">
-        <h2 id="skills-heading">مهاراتي ومسؤولياتي في صناعة المحتوى</h2>
+        <h2 id="skills-heading" data-reveal-title>مهاراتي ومسؤولياتي في صناعة المحتوى</h2>
         <div class="skill-grid">
           <article class="skill" data-reveal>
             <h3>كتابة المحتوى والسكريبتات</h3>
@@ -408,8 +492,8 @@
     <section class="section about" id="about" aria-labelledby="about-heading">
       <div class="wrap experience-layout" id="experience">
         <div class="about-copy">
-          <h2 id="about-heading">الخبرة المهنية</h2>
-          <p>درست طب الأسنان في جامعة المنيا. الخلفية دي علمتني أراجع المعلومة كويس وأشرح المواضيع الصعبة ببساطة.</p>
+          <h2 id="about-heading" data-reveal-title>الخبرة المهنية</h2>
+          <p data-reveal>درست طب الأسنان في جامعة المنيا. الخلفية دي علمتني أراجع المعلومة كويس وأشرح المواضيع الصعبة ببساطة.</p>
           <div class="section-action">
             <a class="button button-outline cv-action" href="https://drive.google.com/file/d/1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl/view?usp=sharing" target="_blank" rel="noopener noreferrer">شوف الـCV</a>
           </div>
@@ -418,7 +502,7 @@
             <li class="timeline-entry" data-reveal>
               <p class="timeline-date">سبتمبر ٢٠٢٦ – دلوقتي</p>
               <div class="timeline-detail">
-                <h3 lang="en">iVein Clinics</h3>
+                <h3 lang="en" data-reveal-title>iVein Clinics</h3>
                 <p class="timeline-role">صانع محتوى · مكان شغلي الحالي</p>
                 <h4 class="job-scope-label">مسؤولياتي</h4>
                 <ul class="job-responsibilities">
@@ -432,7 +516,7 @@
             <li class="timeline-entry" data-reveal>
               <p class="timeline-date">نوفمبر ٢٠٢٥ – سبتمبر ٢٠٢٦</p>
               <div class="timeline-detail">
-                <h3 lang="en">Shiny White</h3>
+                <h3 lang="en" data-reveal-title>Shiny White</h3>
                 <p class="timeline-role">صانع محتوى · سرد طبي</p>
                 <h4 class="job-scope-label">مسؤولياتي</h4>
                 <ul class="job-responsibilities">
@@ -446,7 +530,7 @@
             <li class="timeline-entry" data-reveal>
               <p class="timeline-date">يونيو ٢٠٢٥ – دلوقتي</p>
               <div class="timeline-detail">
-                <h3 lang="en">Smarter With AI Academy</h3>
+                <h3 lang="en" data-reveal-title>Smarter With AI Academy</h3>
                 <p class="timeline-role">مؤسس · محاضر ومستشار في تطبيقات الذكاء الاصطناعي</p>
                 <h4 class="job-scope-label">مسؤولياتي</h4>
                 <ul class="job-responsibilities">
@@ -460,7 +544,7 @@
             <li class="timeline-entry" data-reveal>
               <p class="timeline-date">من أكتوبر ٢٠٢٣</p>
               <div class="timeline-detail">
-                <h3 lang="en">Freelance</h3>
+                <h3 lang="en" data-reveal-title>Freelance</h3>
                 <p class="timeline-role">صانع محتوى وفيديوهات بالـAI</p>
                 <h4 class="job-scope-label">مسؤولياتي</h4>
                 <ul class="job-responsibilities">
@@ -480,8 +564,8 @@
       <section class="section training-chapter" id="education" aria-labelledby="training-heading">
         <div class="wrap training-layout">
           <div class="training-copy">
-            <h2 id="training-heading">كورسات وتدريب الذكاء الاصطناعي</h2>
-            <p>بصمّم وبدرّس كورسات مدفوعة بالعربي من خلال أكاديمية <bdi lang="en">Smarter With AI</bdi>. بنتدرّب على البحث والكتابة والعروض وفيديوهات الـAI، بتاسكات تقدر تطبّقها في شغلك.</p>
+            <h2 id="training-heading" data-reveal-title>كورسات وتدريب الذكاء الاصطناعي</h2>
+            <p data-reveal>بصمّم وبدرّس كورسات مدفوعة بالعربي من خلال أكاديمية <bdi lang="en">Smarter With AI</bdi>. بنتدرّب على البحث والكتابة والعروض وفيديوهات الـAI، بتاسكات تقدر تطبّقها في شغلك.</p>
             <div class="role-scope">
               <h3>مهاراتي ومسؤولياتي</h3>
               <ul>
@@ -508,8 +592,8 @@
       <section class="section consult-chapter" id="consultations" aria-labelledby="consult-heading">
         <div class="wrap consult-layout">
           <div class="consult-copy">
-            <h2 id="consult-heading">استشارات فردية في الذكاء الاصطناعي</h2>
-            <p>هات مهمة حقيقية من شغلك، ونمسكها سوا خطوة بخطوة عشان نطلع بطريقة شغل بالـAI تناسب احتياجك.</p>
+            <h2 id="consult-heading" data-reveal-title>استشارات فردية في الذكاء الاصطناعي</h2>
+            <p data-reveal>هات مهمة حقيقية من شغلك، ونمسكها سوا خطوة بخطوة عشان نطلع بطريقة شغل بالـAI تناسب احتياجك.</p>
             <div class="role-scope">
               <h3>مهاراتي ومسؤولياتي</h3>
               <ul>
@@ -539,8 +623,8 @@
     <div class="wrap">
       <div class="footer-main">
         <div>
-          <h2>خلّينا نتكلم</h2>
-          <p>لو عندك مشروع محتوى، أو عايز تتكلم عن تدريب أو تعاون.</p>
+          <h2 data-reveal-title>خلّينا نتكلم</h2>
+          <p data-reveal>لو عندك مشروع محتوى، أو عايز تتكلم عن تدريب أو تعاون.</p>
         </div>
         <div class="actions contact-actions">
           <a class="button button-light" href="mailto:mahmoud18harb08@gmail.com">ابعتلي إيميل</a>
@@ -551,7 +635,6 @@
       <div class="footer-meta">
         <small>© 2026 محمود حرب</small>
         <a class="button button-quiet" id="resources" href="https://smarterwithaiacademy.com/" lang="en">Smarter With AI Academy</a>
-        <a class="button button-quiet" href="#home">لأول الصفحة</a>
       </div>
     </div>
   </footer>
@@ -578,6 +661,6 @@
       </div>
     </div>
   </dialog>
-  <script src="../script.js?v=portfolio-motion-20261206" defer></script>
+  <script src="../script.js?v=portfolio-readability-20261206" defer></script>
 </body>
 </html>

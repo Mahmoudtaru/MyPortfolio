@@ -245,5 +245,7 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   }, { threshold: .12 });
 
   document.documentElement.classList.add('motion-ready');
-  for (const item of document.querySelectorAll('[data-reveal]')) reveal.observe(item);
+  for (const item of document.querySelectorAll('[data-reveal], [data-reveal-title], [data-reveal-brands]')) {
+    reveal.observe(item);
+  }
 }
