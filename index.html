@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="styles.css?v=portfolio-work-20261206" rel="stylesheet"/>
+<link href="styles.css?v=portfolio-gallery-20261206" rel="stylesheet"/>
 <!-- Structured Data (Schema.org Person) -->
 <script type="application/ld+json">
 {
@@ -74,17 +74,15 @@
 }
   </script>
 </head>
-<body>
+<body id="home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="home">
+  <header class="site-header">
     <div class="wrap header-layout">
-      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">MH</span>Mahmoud Harb</a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#skills">Skills</a>
-        <a href="#ai">AI services</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+      <a class="brand" href="#home">Mahmoud Harb</a>
+      <nav class="main-nav" aria-label="Portfolio sections">
+        <a href="#work" data-section-link aria-current="location">Content</a>
+        <a href="#education" data-section-link>AI Instructor</a>
+        <a href="#consultations" data-section-link>1:1 Consulting</a>
       </nav>
       <div class="languages" role="group" aria-label="Language"><span aria-current="page" class="is-active">EN</span><a href="ar/" hreflang="ar" lang="ar" data-language-link aria-label="العربية">عربي</a></div>
     </div>
@@ -94,16 +92,25 @@
     <section class="hero" aria-labelledby="name">
       <div class="wrap hero-layout">
         <div class="hero-copy">
+          <p class="availability">Open to remote work worldwide</p>
+          <p class="work-modes">Freelance · Part-time · Full-time</p>
           <h1 id="name">Mahmoud Harb</h1>
           <p class="professional-title"><strong>Content Creator</strong><span>AI Instructor &amp; Consultant</span></p>
-          <p class="hero-description">I research and write content, from articles and social posts to video scripts. I also produce AI videos and help people apply AI in their work through paid courses and one-to-one consultations.</p>
+          <p class="hero-description">I research, write and produce content, from articles and scripts to AI videos. I also teach practical AI and help people apply it to their real work.</p>
           <div class="actions">
             <a class="button button-primary" href="#work">See my work<span aria-hidden="true">↓</span></a>
             <a class="button button-outline" href="#contact">Let’s talk</a>
           </div>
         </div>
-        <div class="hero-portrait">
-          <img src="assets/mahmoud-harb.jpg" alt="Mahmoud Harb" width="800" height="800" fetchpriority="high">
+        <div class="hero-aside">
+          <div class="hero-portrait">
+            <img src="assets/mahmoud-harb.jpg" alt="Mahmoud Harb" width="800" height="800" fetchpriority="high">
+          </div>
+          <nav class="hero-contact" aria-label="Contact links">
+              <a class="hero-contact-link" href="mailto:mahmoud18harb08@gmail.com">Email<span class="out-arrow" aria-hidden="true"></span></a>
+              <a class="hero-contact-link" href="https://api.whatsapp.com/send?phone=201157487804" target="_blank" rel="noopener noreferrer">WhatsApp<span class="out-arrow" aria-hidden="true"></span></a>
+              <a class="hero-contact-link" href="https://www.linkedin.com/in/mahmoud-harb-ui1808ux/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="out-arrow" aria-hidden="true"></span></a>
+          </nav>
         </div>
       </div>
     </section>
@@ -136,20 +143,45 @@
       <div class="wrap">
         <h2 id="work-heading">Selected work</h2>
 
-        <article class="case case-featured" id="shiny-white">
-          <div class="case-copy">
-            <p class="brand-label"><bdi lang="en">Shiny White</bdi> · Medical storytelling</p>
-            <h3>Full Mouth Rehab in 2 Hours</h3>
-            <p>A short-form case story that helps people follow a complex dental treatment.</p>
-            <p class="case-role"><strong>My role</strong> I wrote the script and caption and created the AI visual inserts.</p>
-            <a class="button button-primary" href="https://www.instagram.com/reel/DV_U5z1jWoQ/" target="_blank" rel="noopener noreferrer">Watch the reel<span class="out-arrow" aria-hidden="true"></span></a>
-          </div>
-          <div class="case-visual">
+        <article class="reel-showcase" id="shiny-white">
+          <div class="showcase-intro">
             <img src="assets/work/shiny-white.webp" alt="" width="240" height="169" loading="lazy">
             <div>
-              <strong class="featured-result"><bdi>40M+</bdi></strong>
-              <p>Views on this reel</p>
+              <h3>Medical storytelling at Shiny White</h3>
+              <p>I turned complex dental cases into short stories people could follow. Each reel shows what I handled, from writing to visuals and editing.</p>
             </div>
+          </div>
+          <div class="reel-grid">
+            <article class="reel">
+              <strong class="reel-metric"><bdi>40M+</bdi> <small>views</small></strong>
+              <h4>Full Mouth Rehab in 2 Hours</h4>
+              <p>Script, caption and AI visuals</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DV_U5z1jWoQ/" target="_blank" rel="noopener noreferrer">Watch reel<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+              <strong class="reel-metric"><bdi>23M+</bdi> <small>views</small></strong>
+              <h4>Why a Dental Hospital?</h4>
+              <p>Script, caption and AI visuals</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DWJBw4IjeYD/" target="_blank" rel="noopener noreferrer">Watch reel<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+              <strong class="reel-metric"><bdi>12M+</bdi> <small>views</small></strong>
+              <h4>Migraines &amp; Jaw Clicking</h4>
+              <p>Script, caption and AI visuals</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DZa8bceiqEs/" target="_blank" rel="noopener noreferrer">Watch reel<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+              <strong class="reel-metric"><bdi>9M+</bdi> <small>views</small></strong>
+              <h4>From Pain to Smile</h4>
+              <p>Concept, script, AI scenes, voiceover and edit</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DaA4KxXFO-6/" target="_blank" rel="noopener noreferrer">Watch reel<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+
+              <h4>Nightmare in a Cup</h4>
+              <p>Tales Under Anesthesia · Episode 1</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DdPXJDYk1cg/" target="_blank" rel="noopener noreferrer">Watch reel<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
           </div>
         </article>
 
@@ -165,7 +197,21 @@
               <span class="project-company" lang="en" dir="ltr">Shiny Pharma</span>
               <p class="project-type">Dental product films</p>
               <p class="project-role"><strong>My role</strong> Creative direction, storyboards, AI scenes and editing.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1ZJujZo2g473f6RY53t7mGYjmjzGdkk7b?usp=sharing" aria-label="More Glossa samples" target="_blank" rel="noopener noreferrer">More samples<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>All videos (9)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1laVNaLtO4bc62RuRtVLjo7PbvvS7RuDC/view" target="_blank" rel="noopener noreferrer">Glossa Pure<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1YKcl5ZeaGzuqBmlE-y7rEce49zRr857O/view" target="_blank" rel="noopener noreferrer">Glossa by Shiny Pharma · 1<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1k2ET8NKaUrtojfSPv2DzUK2siR1DYrvt/view" target="_blank" rel="noopener noreferrer">Glossa Juniors · Social<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/16NClfYx8CvRC8R4qGueQ2OBtGeh6Drii/view" target="_blank" rel="noopener noreferrer">Glossa by Shiny Pharma · 2<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1G3wPHEvFnzSVlOFqc2OJdVmrbk156VyG/view" target="_blank" rel="noopener noreferrer">Glossa at Endo Show<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/16_N1OrdUs5Noe5eGBz6Fl-zmhTfxToOa/view" target="_blank" rel="noopener noreferrer">Glossa Juniors · Conference<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1BPl6wh9-7x3mnW1fdbzpJLiTo2O0Tdbo/view" target="_blank" rel="noopener noreferrer">Glossa Black Is White<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1NtWdgxL4hoE8BX2MdhMfDoeS7YMDviG8/view" target="_blank" rel="noopener noreferrer">How to Use Glossa<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1H8lacIcOL3vUyCgLGnd02AS3SQMGl4yU/view" target="_blank" rel="noopener noreferrer">Introducing the Glossa Range<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1ZJujZo2g473f6RY53t7mGYjmjzGdkk7b?usp=sharing" target="_blank" rel="noopener noreferrer">Project files<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="akka">
@@ -178,7 +224,22 @@
 
               <p class="project-type">Beauty product bundle ad</p>
               <p class="project-role"><strong>My role</strong> Concept, copy, script and AI video production.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1aj6il_2NTvbgOJnVXtIymrxKfmsrHSlH?usp=sharing" aria-label="More AKKA samples" target="_blank" rel="noopener noreferrer">More samples<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>All videos (10)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1popRYBUgJmd5uhpHAIbgFGKmqRkXtl2V/view" target="_blank" rel="noopener noreferrer">Beauty Bundle<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1MqpVHOdeKtADBWJXQ06WxRFN4cL5a0sM/view" target="_blank" rel="noopener noreferrer">Complete Care Bundle<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1d08DVdHYbMd3_OHgC3_PveXNp5MI5nwx/view" target="_blank" rel="noopener noreferrer">Distinction Bundle<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/17tY4qVK35a7Jul27Qk_0gIwYM2SCS3eA/view" target="_blank" rel="noopener noreferrer">Diamond Bundle<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1HnARvv4InV7nRI4ht5TNgqnqHf79fmq0/view" target="_blank" rel="noopener noreferrer">Essentials Bundle<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1HymgV29Y1qoNED7P6B4T-hkNExbU4IUR/view" target="_blank" rel="noopener noreferrer">Brand Film 1<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1s7jIHdQVnAVMrU0KVayqNBP6QieTe43p/view" target="_blank" rel="noopener noreferrer">Brand Film 2<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1skTh1PvtIpRmJpQ4rImlV19PtCPgpXlH/view" target="_blank" rel="noopener noreferrer">Brand Film 3<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1oQellTVO9NEQW2f-97w8IVesF456PY8W/view" target="_blank" rel="noopener noreferrer">Brand Film 4<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1Xi-m0oRU5wBsFfa0Qz5mpMyunItocZJX/view" target="_blank" rel="noopener noreferrer">Brand Film 5<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1aj6il_2NTvbgOJnVXtIymrxKfmsrHSlH?usp=sharing" target="_blank" rel="noopener noreferrer">Project files<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="doys">
@@ -191,7 +252,16 @@
 
               <p class="project-type">Personal care product film</p>
               <p class="project-role"><strong>My role</strong> Product storytelling, storyboard and AI production.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/10xfFefMKildUGDQIqeUZ_ebQLPtqSalC?usp=sharing" aria-label="More DOYS samples" target="_blank" rel="noopener noreferrer">More samples<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>All videos (4)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1ZU0YxYmcEcV5Gf4jjzhpWnXZRBxmnlLJ/view" target="_blank" rel="noopener noreferrer">DOYS Care Kit<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1InN0acHES_79YtjfrkTi1uz774yPuzTE/view" target="_blank" rel="noopener noreferrer">Boundless Love Bundle<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1stPCoQ9ORDHkYqV0C6JZK7FziHkFFqvJ/view" target="_blank" rel="noopener noreferrer">Hair Care Bundle · 1<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1Mzr6OIbtgzkz1l_nP0hhEGuvZsZYQzOz/view" target="_blank" rel="noopener noreferrer">Hair Care Bundle · 2<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/10xfFefMKildUGDQIqeUZ_ebQLPtqSalC?usp=sharing" target="_blank" rel="noopener noreferrer">Project files<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="ikaf">
@@ -204,7 +274,17 @@
 
               <p class="project-type">Fashion product film</p>
               <p class="project-role"><strong>My role</strong> Creative direction, storyboard, AI scenes and editing.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1GudriAUre6Y--x9tqzq98gIAjBlbUS17?usp=sharing" aria-label="More IKAF samples" target="_blank" rel="noopener noreferrer">More samples<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>All videos (5)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1-iJ_PkhmT6dbXJtiJoaEq3teCLkRv0CF/view" target="_blank" rel="noopener noreferrer">IKAF Diamond Emirati Thobe<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1k9wMLg0ZjSJp25SpLYfP6HKQrRCTViHB/view" target="_blank" rel="noopener noreferrer">Embroidered Moroccan Linen Galabeya<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1_2Sae3zGqRxD-0ZZGRZBpwDUduqj4RT2/view" target="_blank" rel="noopener noreferrer">Linen Galabeya<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1ZCQOoCF1m7ZhQ13M5w3mqTGaUqRgT-1g/view" target="_blank" rel="noopener noreferrer">Moroccan Fes Thobe<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1Fks9Kjymxcj2Lhcm9z_tvWdVlJEiq28a/view" target="_blank" rel="noopener noreferrer">IKAF Blue Emirati Thobe<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1GudriAUre6Y--x9tqzq98gIAjBlbUS17?usp=sharing" target="_blank" rel="noopener noreferrer">Project files<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="vessel-globe">
@@ -217,6 +297,7 @@
 
               <p class="project-type">Brand video</p>
               <p class="project-role"><strong>My role</strong> AI video production.</p>
+              <a class="inline-link project-folder" href="https://drive.google.com/file/d/1NvZGKfn_UsLbMStkiCZSVcwWAz4bBumJ/view" target="_blank" rel="noopener noreferrer">Watch video<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="tadawi">
@@ -229,6 +310,13 @@
 
               <p class="project-type">Brand video</p>
               <p class="project-role"><strong>My role</strong> AI video production.</p>
+              <details class="film-list">
+                <summary>All videos (2)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1vyhY8jxNj8JnMiTd60PAn9Fv-xjz6Lu0/view" target="_blank" rel="noopener noreferrer">Tadawi Film · 1<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1aBdU1subNLxtK_0CO09Kgs2uqHZDuRAp/view" target="_blank" rel="noopener noreferrer">Tadawi Film · 2<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
             </div>
           </article>
           <article class="project" id="marshmallow">
@@ -241,25 +329,17 @@
 
               <p class="project-type">Product video</p>
               <p class="project-role"><strong>My role</strong> Product visuals, storyboard and AI video.</p>
+              <a class="inline-link project-folder" href="https://drive.google.com/file/d/1SMFYEjmXcnyNkLaSMSDMXFORs9Vs5tUn/view" target="_blank" rel="noopener noreferrer">Watch video<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
         </div>
 
-        <details class="archive">
-          <summary>More Shiny White work</summary>
-          <ul class="archive-list">
-            <li><a href="https://www.instagram.com/reel/DaA4KxXFO-6/" target="_blank" rel="noopener noreferrer"><span>From Pain to Smile</span><small>Full AI video · 9M+ views</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://www.instagram.com/reel/DWJBw4IjeYD/" target="_blank" rel="noopener noreferrer"><span>Why a Dental Hospital?</span><small>Script, caption &amp; AI visuals</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://www.instagram.com/reel/DZa8bceiqEs/" target="_blank" rel="noopener noreferrer"><span>Migraines &amp; Jaw Clicking</span><small>Script, caption &amp; AI visuals</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://www.instagram.com/reel/DdPXJDYk1cg/" target="_blank" rel="noopener noreferrer"><span><bdi lang="ar">حكايات تحت البنج</bdi></span><small>Medical storytelling series</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-          </ul>
-        </details>
       </div>
     </section>
 
     <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
       <div class="wrap">
-        <h2 id="skills-heading">Skills & responsibilities</h2>
+        <h2 id="skills-heading">Content skills &amp; responsibilities</h2>
         <div class="skill-grid">
           <article class="skill">
             <h3>Writing &amp; scriptwriting</h3>
@@ -281,61 +361,94 @@
             <p>Shape content around the audience, brand voice and platform, and turn ideas into a plan the team can use.</p>
             <p class="skill-examples">Content calendars, briefs and campaign ideas</p>
           </article>
-          <article class="skill">
-            <h3>AI training &amp; curriculum</h3>
-            <p>Design and teach practical Arabic courses and workshops, with exercises and feedback.</p>
-            <p class="skill-examples">Lessons, workshops and assignments</p>
-          </article>
-          <article class="skill">
-            <h3>One-to-one AI consulting</h3>
-            <p>Work through a real task with the client, choose tools and design a repeatable workflow or custom AI assistant.</p>
-            <p class="skill-examples">AI workflows and custom assistants</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section ai-section" id="ai" aria-labelledby="ai-heading">
-      <span id="expertise"></span>
-      <div class="wrap">
-        <div class="section-heading">
-          <h2 id="ai-heading">AI training &amp; consulting</h2>
-          <p>Through Smarter With AI Academy</p>
-        </div>
-        <div class="service-grid">
-          <article class="service service-courses" id="education">
-            <h3>Paid AI courses</h3>
-            <p>Learn in Arabic through a live or recorded diploma. I teach research, writing, presentations and visual production using hands-on assignments.</p>
-            <a class="button button-primary" href="https://smarterwithaiacademy.com/en/diploma">Explore the AI diploma<span class="out-arrow" aria-hidden="true"></span></a>
-          </article>
-          <article class="service service-consulting" id="consultations">
-            <h3>One-to-one AI consulting</h3>
-            <p>Bring a real task or problem from your work. In a private session, we can build a workflow, choose tools or set up a custom AI assistant around what you need.</p>
-            <a class="button button-light" href="https://smarterwithaiacademy.com/en/consultation">Explore private consultations<span class="out-arrow" aria-hidden="true"></span></a>
-          </article>
         </div>
       </div>
     </section>
 
     <section class="section about" id="about" aria-labelledby="about-heading">
-      <div class="wrap">
+      <div class="wrap experience-layout" id="experience">
         <div class="about-copy">
-          <h2 id="about-heading">About me</h2>
-          <p>I studied dentistry at Minya University. It taught me to look closely at the evidence and explain technical ideas in a way people can use. Today I bring that approach to writing, visual storytelling and teaching practical AI.</p>
+          <h2 id="about-heading">Experience</h2>
+          <p>My background in dentistry taught me to research carefully and make technical ideas easier to follow.</p>
           <a class="inline-link" href="https://drive.google.com/file/d/1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl/view?usp=sharing" target="_blank" rel="noopener noreferrer">View CV<span class="out-arrow" aria-hidden="true"></span></a>
         </div>
-      </div>
-      <div class="wrap profile-grid">
-        <div class="experience" id="experience">
-          <h3>Experience</h3>
-          <ul>
-            <li><strong><bdi lang="en">iVein Clinics</bdi></strong><span>Current employer</span></li>
-            <li><strong><bdi lang="en">Shiny White</bdi></strong><span><bdi>2025–2026</bdi> · Content Creator · Medical storytelling</span></li>
-            <li><strong><bdi lang="en">Smarter With AI Academy</bdi></strong><span>Founder · AI Instructor & Consultant</span></li>
-          </ul>
-        </div>
+        <ol class="timeline">
+            <li class="timeline-entry">
+              <p class="timeline-date">Sep 2026 – Present</p>
+              <div class="timeline-detail">
+                <h3 lang="en">iVein Clinics</h3>
+                <p class="timeline-role">Current employer</p>
+
+              </div>
+            </li>
+            <li class="timeline-entry">
+              <p class="timeline-date">Nov 2025 – Sep 2026</p>
+              <div class="timeline-detail">
+                <h3 lang="en">Shiny White</h3>
+                <p class="timeline-role">Content Creator · Medical storytelling</p>
+                <p>Research, scriptwriting, captions, AI visuals and complete video production for selected projects.</p>
+              </div>
+            </li>
+            <li class="timeline-entry">
+              <p class="timeline-date">Jun 2025 – Present</p>
+              <div class="timeline-detail">
+                <h3 lang="en">Smarter With AI Academy</h3>
+                <p class="timeline-role">Founder · AI Instructor &amp; Consultant</p>
+                <p>Design and teach practical courses in Arabic and run one-to-one consultations.</p>
+              </div>
+            </li>
+            <li class="timeline-entry">
+              <p class="timeline-date">From Oct 2023</p>
+              <div class="timeline-detail">
+                <h3 lang="en">Freelance</h3>
+                <p class="timeline-role">AI Video &amp; Content Creator</p>
+                <p>Write, storyboard and produce content and AI films for brands, from the first idea to the final delivery.</p>
+              </div>
+            </li>
+        </ol>
       </div>
     </section>
+
+    <div id="ai">
+      <span id="expertise"></span>
+      <section class="section training-chapter" id="education" aria-labelledby="training-heading">
+        <div class="wrap training-layout">
+          <div class="training-copy">
+            <h2 id="training-heading">AI courses &amp; training</h2>
+            <p>I design and teach paid AI courses in Arabic through Smarter With AI Academy. We practice research, writing, presentations and AI video using tasks you can bring back to your own work.</p>
+          </div>
+          <div class="training-paths">
+            <article class="training-path">
+              <h3>Live AI diploma</h3>
+              <p>Learn with a cohort, work on assignments and get feedback as you go.</p>
+              <a class="service-link" href="https://smarterwithaiacademy.com/en/live-diploma">Explore the live diploma<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="training-path">
+              <h3>Recorded AI diploma</h3>
+              <p>Follow a structured curriculum at your own pace, with practical examples and exercises.</p>
+              <a class="service-link" href="https://smarterwithaiacademy.com/en/recorded-diploma">Explore the recorded diploma<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section consult-chapter" id="consultations" aria-labelledby="consult-heading">
+        <div class="wrap consult-layout">
+          <div class="consult-copy">
+            <h2 id="consult-heading">One-to-one AI consultations</h2>
+            <p>Bring one real task from your work. We’ll walk through it together and build an AI workflow around your needs.</p>
+            <a class="button button-primary" href="https://smarterwithaiacademy.com/en/consultation">Explore private consultations<span class="out-arrow" aria-hidden="true"></span></a>
+          </div>
+          <div class="consult-examples">
+            <h3>What we can work on</h3>
+            <ul>
+            <li><h4>Content &amp; research</h4><p>Go from research and sources to a draft, a script or a presentation.</p></li>
+            <li><h4>Tools &amp; workflows</h4><p>Pick the right tools and build steps you can repeat.</p></li>
+            <li><h4>Custom AI assistants</h4><p>Set up an assistant around a specific task or a set of materials.</p></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer" id="contact">
@@ -358,6 +471,6 @@
       </div>
     </div>
   </footer>
-  <script src="script.js?v=portfolio-20261206" defer></script>
+  <script src="script.js?v=portfolio-gallery-20261206" defer></script>
 </body>
 </html>

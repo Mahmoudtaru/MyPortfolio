@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="../styles.css?v=portfolio-work-20261206" rel="stylesheet"/>
+<link href="../styles.css?v=portfolio-gallery-20261206" rel="stylesheet"/>
 <!-- Structured Data (Schema.org Person) -->
 <script type="application/ld+json">
 {
@@ -73,17 +73,15 @@
 }
   </script>
 </head>
-<body>
+<body id="home">
   <a class="skip-link" href="#main">انتقل للمحتوى</a>
-  <header class="site-header" id="home">
+  <header class="site-header">
     <div class="wrap header-layout">
-      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">MH</span>محمود حرب</a>
-      <nav class="main-nav" aria-label="أقسام الموقع">
-        <a href="#work">أعمالي</a>
-        <a href="#skills">مهاراتي</a>
-        <a href="#ai">خدمات AI</a>
-        <a href="#experience">الخبرة</a>
-        <a href="#contact">تواصل</a>
+      <a class="brand" href="#home">محمود حرب</a>
+      <nav class="main-nav" aria-label="أقسام البورتفوليو">
+        <a href="#work" data-section-link aria-current="location">صناعة المحتوى</a>
+        <a href="#education" data-section-link>تدريب الـAI</a>
+        <a href="#consultations" data-section-link>استشارات فردية</a>
       </nav>
       <div class="languages" role="group" aria-label="لغة الموقع"><a href="../" hreflang="en" lang="en" data-language-link aria-label="English">EN</a><span aria-current="page" class="is-active">عربي</span></div>
     </div>
@@ -93,16 +91,25 @@
     <section class="hero" aria-labelledby="name">
       <div class="wrap hero-layout">
         <div class="hero-copy">
+          <p class="availability">متاح للشغل عن بُعد من أي مكان</p>
+          <p class="work-modes">فريلانس · دوام جزئي · دوام كامل</p>
           <h1 id="name">محمود حرب</h1>
           <p class="professional-title"><strong>صانع محتوى</strong><span>محاضر ومستشار في تطبيقات الذكاء الاصطناعي</span></p>
-          <p class="hero-description">ببحث وبكتب محتوى، من المقالات والبوستات لسكريبتات الفيديو. كمان بنتج فيديوهات بالذكاء الاصطناعي، وبساعد الناس تستخدمه في شغلها من خلال كورسات مدفوعة واستشارات فردية.</p>
+          <p class="hero-description">ببحث وبكتب محتوى ومقالات وسكريبتات، وبنتج فيديوهات بالـAI. وبعلّم الناس إزاي تستخدم الذكاء الاصطناعي في شغلها من خلال التدريب والاستشارات الفردية.</p>
           <div class="actions">
-            <a class="button button-primary" href="#work">شوف أعمالي<span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#work">شوف شغلي<span aria-hidden="true">↓</span></a>
             <a class="button button-outline" href="#contact">خلّينا نتكلم</a>
           </div>
         </div>
-        <div class="hero-portrait">
-          <img src="../assets/mahmoud-harb.jpg" alt="محمود حرب" width="800" height="800" fetchpriority="high">
+        <div class="hero-aside">
+          <div class="hero-portrait">
+            <img src="../assets/mahmoud-harb.jpg" alt="محمود حرب" width="800" height="800" fetchpriority="high">
+          </div>
+          <nav class="hero-contact" aria-label="وسائل التواصل">
+              <a class="hero-contact-link" href="mailto:mahmoud18harb08@gmail.com">الإيميل<span class="out-arrow" aria-hidden="true"></span></a>
+              <a class="hero-contact-link" href="https://api.whatsapp.com/send?phone=201157487804" target="_blank" rel="noopener noreferrer">واتساب<span class="out-arrow" aria-hidden="true"></span></a>
+              <a class="hero-contact-link" href="https://www.linkedin.com/in/mahmoud-harb-ui1808ux/" target="_blank" rel="noopener noreferrer">لينكدإن<span class="out-arrow" aria-hidden="true"></span></a>
+          </nav>
         </div>
       </div>
     </section>
@@ -135,20 +142,45 @@
       <div class="wrap">
         <h2 id="work-heading">أعمال مختارة</h2>
 
-        <article class="case case-featured" id="shiny-white">
-          <div class="case-copy">
-            <p class="brand-label"><bdi lang="en">Shiny White</bdi> · سرد طبي</p>
-            <h3>إعادة تأهيل الفم في ساعتين</h3>
-            <p>قصة قصيرة بتقدّم حالة أسنان معقّدة بطريقة سهلة المتابعة.</p>
-            <p class="case-role"><strong>دوري</strong> كتبت السكريبت والكابشن، وجهّزت المشاهد المضافة بالـAI.</p>
-            <a class="button button-primary" href="https://www.instagram.com/reel/DV_U5z1jWoQ/" target="_blank" rel="noopener noreferrer">شوف الريل<span class="out-arrow" aria-hidden="true"></span></a>
-          </div>
-          <div class="case-visual">
+        <article class="reel-showcase" id="shiny-white">
+          <div class="showcase-intro">
             <img src="../assets/work/shiny-white.webp" alt="" width="240" height="169" loading="lazy">
             <div>
-              <strong class="featured-result"><bdi>40M+</bdi></strong>
-              <p>مشاهدة للريل</p>
+              <h3>السرد الطبي في Shiny White</h3>
+              <p>حوّلت حالات أسنان معقّدة لقصص قصيرة الناس تقدر تتابعها. كل ريل موضّح دوري فيه، من الكتابة للمشاهد والمونتاج.</p>
             </div>
+          </div>
+          <div class="reel-grid">
+            <article class="reel">
+              <strong class="reel-metric"><bdi>40M+</bdi> <small>مشاهدة</small></strong>
+              <h4>إعادة تأهيل الفم في ساعتين</h4>
+              <p>السكريبت والكابشن ومشاهد بالـAI</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DV_U5z1jWoQ/" target="_blank" rel="noopener noreferrer">شوف الريل<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+              <strong class="reel-metric"><bdi>23M+</bdi> <small>مشاهدة</small></strong>
+              <h4>ليه مستشفى أسنان؟</h4>
+              <p>السكريبت والكابشن ومشاهد بالـAI</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DWJBw4IjeYD/" target="_blank" rel="noopener noreferrer">شوف الريل<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+              <strong class="reel-metric"><bdi>12M+</bdi> <small>مشاهدة</small></strong>
+              <h4>صداع وطقطقة في الفك</h4>
+              <p>السكريبت والكابشن ومشاهد بالـAI</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DZa8bceiqEs/" target="_blank" rel="noopener noreferrer">شوف الريل<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+              <strong class="reel-metric"><bdi>9M+</bdi> <small>مشاهدة</small></strong>
+              <h4>من الألم للابتسامة</h4>
+              <p>الفكرة والسكريبت والمشاهد والصوت والمونتاج</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DaA4KxXFO-6/" target="_blank" rel="noopener noreferrer">شوف الريل<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="reel">
+
+              <h4>كابوس في كوباية</h4>
+              <p>حكايات تحت البنج · الحلقة الأولى</p>
+              <a class="reel-link" href="https://www.instagram.com/reel/DdPXJDYk1cg/" target="_blank" rel="noopener noreferrer">شوف الريل<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
           </div>
         </article>
 
@@ -164,7 +196,21 @@
               <span class="project-company" lang="en" dir="ltr">Shiny Pharma</span>
               <p class="project-type">فيديوهات منتجات عناية بالأسنان</p>
               <p class="project-role"><strong>دوري</strong> الإخراج الإبداعي والستوري بورد ومشاهد الـAI والمونتاج.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1ZJujZo2g473f6RY53t7mGYjmjzGdkk7b?usp=sharing" aria-label="باقي شغل Glossa" target="_blank" rel="noopener noreferrer">باقي الشغل<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>كل الفيديوهات (9)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1laVNaLtO4bc62RuRtVLjo7PbvvS7RuDC/view" target="_blank" rel="noopener noreferrer">Glossa Pure<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1YKcl5ZeaGzuqBmlE-y7rEce49zRr857O/view" target="_blank" rel="noopener noreferrer">جلوسا من شايني فارما · ١<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1k2ET8NKaUrtojfSPv2DzUK2siR1DYrvt/view" target="_blank" rel="noopener noreferrer">Glossa Juniors · السوشيال<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/16NClfYx8CvRC8R4qGueQ2OBtGeh6Drii/view" target="_blank" rel="noopener noreferrer">جلوسا من شايني فارما · ٢<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1G3wPHEvFnzSVlOFqc2OJdVmrbk156VyG/view" target="_blank" rel="noopener noreferrer">جلوسا في مؤتمر Endo Show<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/16_N1OrdUs5Noe5eGBz6Fl-zmhTfxToOa/view" target="_blank" rel="noopener noreferrer">Glossa Juniors · المؤتمر<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1BPl6wh9-7x3mnW1fdbzpJLiTo2O0Tdbo/view" target="_blank" rel="noopener noreferrer">Glossa Black Is White<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1NtWdgxL4hoE8BX2MdhMfDoeS7YMDviG8/view" target="_blank" rel="noopener noreferrer">طريقة استخدام جلوسا<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1H8lacIcOL3vUyCgLGnd02AS3SQMGl4yU/view" target="_blank" rel="noopener noreferrer">تقديم مجموعة منتجات جلوسا<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1ZJujZo2g473f6RY53t7mGYjmjzGdkk7b?usp=sharing" target="_blank" rel="noopener noreferrer">ملفات المشروع<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="akka">
@@ -177,7 +223,22 @@
 
               <p class="project-type">إعلان لباقة منتجات تجميل</p>
               <p class="project-role"><strong>دوري</strong> الفكرة والكتابة والسكريبت وإنتاج الفيديو بالـAI.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1aj6il_2NTvbgOJnVXtIymrxKfmsrHSlH?usp=sharing" aria-label="باقي شغل AKKA" target="_blank" rel="noopener noreferrer">باقي الشغل<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>كل الفيديوهات (10)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1popRYBUgJmd5uhpHAIbgFGKmqRkXtl2V/view" target="_blank" rel="noopener noreferrer">باقة الجمال<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1MqpVHOdeKtADBWJXQ06WxRFN4cL5a0sM/view" target="_blank" rel="noopener noreferrer">باقة العناية الكاملة<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1d08DVdHYbMd3_OHgC3_PveXNp5MI5nwx/view" target="_blank" rel="noopener noreferrer">باقة التميز<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/17tY4qVK35a7Jul27Qk_0gIwYM2SCS3eA/view" target="_blank" rel="noopener noreferrer">باقة الألماس<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1HnARvv4InV7nRI4ht5TNgqnqHf79fmq0/view" target="_blank" rel="noopener noreferrer">باقة الأساس<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1HymgV29Y1qoNED7P6B4T-hkNExbU4IUR/view" target="_blank" rel="noopener noreferrer">فيديو البراند 1<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1s7jIHdQVnAVMrU0KVayqNBP6QieTe43p/view" target="_blank" rel="noopener noreferrer">فيديو البراند 2<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1skTh1PvtIpRmJpQ4rImlV19PtCPgpXlH/view" target="_blank" rel="noopener noreferrer">فيديو البراند 3<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1oQellTVO9NEQW2f-97w8IVesF456PY8W/view" target="_blank" rel="noopener noreferrer">فيديو البراند 4<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1Xi-m0oRU5wBsFfa0Qz5mpMyunItocZJX/view" target="_blank" rel="noopener noreferrer">فيديو البراند 5<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1aj6il_2NTvbgOJnVXtIymrxKfmsrHSlH?usp=sharing" target="_blank" rel="noopener noreferrer">ملفات المشروع<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="doys">
@@ -190,7 +251,16 @@
 
               <p class="project-type">فيديو لمنتجات العناية الشخصية</p>
               <p class="project-role"><strong>دوري</strong> صياغة قصة المنتج والستوري بورد وإنتاج الفيديو بالـAI.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/10xfFefMKildUGDQIqeUZ_ebQLPtqSalC?usp=sharing" aria-label="باقي شغل DOYS" target="_blank" rel="noopener noreferrer">باقي الشغل<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>كل الفيديوهات (4)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1ZU0YxYmcEcV5Gf4jjzhpWnXZRBxmnlLJ/view" target="_blank" rel="noopener noreferrer">باقة DOYS Care<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1InN0acHES_79YtjfrkTi1uz774yPuzTE/view" target="_blank" rel="noopener noreferrer">باقة Boundless Love<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1stPCoQ9ORDHkYqV0C6JZK7FziHkFFqvJ/view" target="_blank" rel="noopener noreferrer">باقة العناية بالشعر · ١<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1Mzr6OIbtgzkz1l_nP0hhEGuvZsZYQzOz/view" target="_blank" rel="noopener noreferrer">باقة العناية بالشعر · ٢<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/10xfFefMKildUGDQIqeUZ_ebQLPtqSalC?usp=sharing" target="_blank" rel="noopener noreferrer">ملفات المشروع<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="ikaf">
@@ -203,7 +273,17 @@
 
               <p class="project-type">فيديو منتج لبراند ملابس</p>
               <p class="project-role"><strong>دوري</strong> الإخراج الإبداعي والستوري بورد ومشاهد الـAI والمونتاج.</p>
-              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1GudriAUre6Y--x9tqzq98gIAjBlbUS17?usp=sharing" aria-label="باقي شغل IKAF" target="_blank" rel="noopener noreferrer">باقي الشغل<span class="out-arrow" aria-hidden="true"></span></a>
+              <details class="film-list">
+                <summary>كل الفيديوهات (5)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1-iJ_PkhmT6dbXJtiJoaEq3teCLkRv0CF/view" target="_blank" rel="noopener noreferrer">ثوب إكاف دايموند الإماراتي<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1k9wMLg0ZjSJp25SpLYfP6HKQrRCTViHB/view" target="_blank" rel="noopener noreferrer">جلابية كتان مغربي مطرز<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1_2Sae3zGqRxD-0ZZGRZBpwDUduqj4RT2/view" target="_blank" rel="noopener noreferrer">جلابية كتان شبابية<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1ZCQOoCF1m7ZhQ13M5w3mqTGaUqRgT-1g/view" target="_blank" rel="noopener noreferrer">ثوب فاس مغربي<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1Fks9Kjymxcj2Lhcm9z_tvWdVlJEiq28a/view" target="_blank" rel="noopener noreferrer">ثوب إكاف بلو الإماراتي<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
+              <a class="inline-link project-folder" href="https://drive.google.com/drive/folders/1GudriAUre6Y--x9tqzq98gIAjBlbUS17?usp=sharing" target="_blank" rel="noopener noreferrer">ملفات المشروع<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="vessel-globe">
@@ -216,6 +296,7 @@
 
               <p class="project-type">فيديو للبراند</p>
               <p class="project-role"><strong>دوري</strong> إنتاج الفيديو بالـAI.</p>
+              <a class="inline-link project-folder" href="https://drive.google.com/file/d/1NvZGKfn_UsLbMStkiCZSVcwWAz4bBumJ/view" target="_blank" rel="noopener noreferrer">شوف الفيديو<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
           <article class="project" id="tadawi">
@@ -228,6 +309,13 @@
 
               <p class="project-type">فيديو للبراند</p>
               <p class="project-role"><strong>دوري</strong> إنتاج الفيديو بالـAI.</p>
+              <details class="film-list">
+                <summary>كل الفيديوهات (2)</summary>
+                <ul>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1vyhY8jxNj8JnMiTd60PAn9Fv-xjz6Lu0/view" target="_blank" rel="noopener noreferrer">فيديو تداوي · ١<span class="out-arrow" aria-hidden="true"></span></a></li>
+                  <li><a class="film-link" href="https://drive.google.com/file/d/1aBdU1subNLxtK_0CO09Kgs2uqHZDuRAp/view" target="_blank" rel="noopener noreferrer">فيديو تداوي · ٢<span class="out-arrow" aria-hidden="true"></span></a></li>
+                </ul>
+              </details>
             </div>
           </article>
           <article class="project" id="marshmallow">
@@ -240,25 +328,17 @@
 
               <p class="project-type">فيديو منتج</p>
               <p class="project-role"><strong>دوري</strong> تصوّر المنتج والستوري بورد وإنتاج الفيديو بالـAI.</p>
+              <a class="inline-link project-folder" href="https://drive.google.com/file/d/1SMFYEjmXcnyNkLaSMSDMXFORs9Vs5tUn/view" target="_blank" rel="noopener noreferrer">شوف الفيديو<span class="out-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
         </div>
 
-        <details class="archive">
-          <summary>نماذج تانية من Shiny White</summary>
-          <ul class="archive-list">
-            <li><a href="https://www.instagram.com/reel/DaA4KxXFO-6/" target="_blank" rel="noopener noreferrer"><span>من الألم للابتسامة</span><small>فيديو كامل بالـAI · <bdi>9M+</bdi> مشاهدة</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://www.instagram.com/reel/DWJBw4IjeYD/" target="_blank" rel="noopener noreferrer"><span>ليه مستشفى أسنان؟</span><small>سكريبت وكابشن ومشاهد بالـAI</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://www.instagram.com/reel/DZa8bceiqEs/" target="_blank" rel="noopener noreferrer"><span>صداع وطقطقة في الفك</span><small>سكريبت وكابشن ومشاهد بالـAI</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-            <li><a href="https://www.instagram.com/reel/DdPXJDYk1cg/" target="_blank" rel="noopener noreferrer"><span>حكايات تحت البنج</span><small>سلسلة قصص طبية</small><span class="out-arrow" aria-hidden="true"></span></a></li>
-          </ul>
-        </details>
       </div>
     </section>
 
     <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
       <div class="wrap">
-        <h2 id="skills-heading">مهاراتي ومسؤولياتي</h2>
+        <h2 id="skills-heading">مهاراتي ومسؤولياتي في صناعة المحتوى</h2>
         <div class="skill-grid">
           <article class="skill">
             <h3>كتابة المحتوى والسكريبتات</h3>
@@ -280,61 +360,94 @@
             <p>بحدد زاوية المحتوى حسب الجمهور ونبرة البراند والمنصة، وبحوّل الأفكار لخطة يقدر التيم ينفذها.</p>
             <p class="skill-examples">خطط محتوى وبريفات وأفكار حملات</p>
           </article>
-          <article class="skill">
-            <h3>التدريب وتصميم المناهج</h3>
-            <p>بصمّم وبدرّس كورسات وورش بالعربي، فيها تطبيقات وتاسكات وفيدباك.</p>
-            <p class="skill-examples">دروس وورش وتطبيقات عملية</p>
-          </article>
-          <article class="skill">
-            <h3>استشارات فردية في الـAI</h3>
-            <p>بشتغل على مهمة حقيقية مع كل شخص، وبساعده يختار أدواته ويبني طريقة شغل قابلة للتكرار أو مساعد مخصص.</p>
-            <p class="skill-examples">طرق شغل ومساعدين مخصصين بالـAI</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section ai-section" id="ai" aria-labelledby="ai-heading">
-      <span id="expertise"></span>
-      <div class="wrap">
-        <div class="section-heading">
-          <h2 id="ai-heading">التدريب والاستشارات</h2>
-          <p>من خلال أكاديمية <bdi class="brand-name" lang="en">Smarter With AI</bdi></p>
-        </div>
-        <div class="service-grid">
-          <article class="service service-courses" id="education">
-            <h3>كورسات ذكاء اصطناعي مدفوعة</h3>
-            <p>دبلومة بالعربي تقدر تحضرها لايف أو تتابعها مسجلة. فيها تطبيقات وتاسكات على البحث والكتابة والعروض والصور والفيديو.</p>
-            <a class="button button-primary" href="https://smarterwithaiacademy.com/diploma">شوف تفاصيل الدبلومة<span class="out-arrow" aria-hidden="true"></span></a>
-          </article>
-          <article class="service service-consulting" id="consultations">
-            <h3>استشارات فردية في الذكاء الاصطناعي</h3>
-            <p>هات مهمة أو مشكلة من شغلك، ونشتغل عليها سوا في جلسة فردية. ممكن نرتّب طريقة الشغل، أو نختار الأدوات المناسبة، أو نجهّز مساعد AI على قد احتياجك.</p>
-            <a class="button button-light" href="https://smarterwithaiacademy.com/consultation">شوف تفاصيل الاستشارات<span class="out-arrow" aria-hidden="true"></span></a>
-          </article>
         </div>
       </div>
     </section>
 
     <section class="section about" id="about" aria-labelledby="about-heading">
-      <div class="wrap">
+      <div class="wrap experience-layout" id="experience">
         <div class="about-copy">
-          <h2 id="about-heading">عني</h2>
-          <p>درست طب الأسنان في جامعة المنيا. الخلفية دي علمتني أراجع المعلومة كويس وأشرح المواضيع الصعبة بكلام الناس تقدر تستخدمه. وده اللي بطبّقه في الكتابة والفيديو وتعليم الذكاء الاصطناعي.</p>
+          <h2 id="about-heading">الخبرة المهنية</h2>
+          <p>درست طب الأسنان في جامعة المنيا. الخلفية دي علمتني أراجع المعلومة كويس وأشرح المواضيع الصعبة ببساطة.</p>
           <a class="inline-link" href="https://drive.google.com/file/d/1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl/view?usp=sharing" target="_blank" rel="noopener noreferrer">شوف الـCV<span class="out-arrow" aria-hidden="true"></span></a>
         </div>
-      </div>
-      <div class="wrap profile-grid">
-        <div class="experience" id="experience">
-          <h3>الخبرة المهنية</h3>
-          <ul>
-            <li><strong><bdi lang="en">iVein Clinics</bdi></strong><span>مكان شغلي الحالي</span></li>
-            <li><strong><bdi lang="en">Shiny White</bdi></strong><span><bdi>٢٠٢٥–٢٠٢٦</bdi> · صانع محتوى · سرد طبي</span></li>
-            <li><strong><bdi lang="en">Smarter With AI Academy</bdi></strong><span>مؤسس · محاضر ومستشار في تطبيقات الذكاء الاصطناعي</span></li>
-          </ul>
-        </div>
+        <ol class="timeline">
+            <li class="timeline-entry">
+              <p class="timeline-date">سبتمبر ٢٠٢٦ – دلوقتي</p>
+              <div class="timeline-detail">
+                <h3 lang="en">iVein Clinics</h3>
+                <p class="timeline-role">مكان شغلي الحالي</p>
+
+              </div>
+            </li>
+            <li class="timeline-entry">
+              <p class="timeline-date">نوفمبر ٢٠٢٥ – سبتمبر ٢٠٢٦</p>
+              <div class="timeline-detail">
+                <h3 lang="en">Shiny White</h3>
+                <p class="timeline-role">صانع محتوى · سرد طبي</p>
+                <p>البحث والسكريبتات والكابشن ومشاهد الـAI، وإنتاج فيديوهات كاملة لمشاريع مختارة.</p>
+              </div>
+            </li>
+            <li class="timeline-entry">
+              <p class="timeline-date">يونيو ٢٠٢٥ – دلوقتي</p>
+              <div class="timeline-detail">
+                <h3 lang="en">Smarter With AI Academy</h3>
+                <p class="timeline-role">مؤسس · محاضر ومستشار في تطبيقات الذكاء الاصطناعي</p>
+                <p>بصمّم وبدرّس كورسات عملية بالعربي وبقدّم استشارات فردية.</p>
+              </div>
+            </li>
+            <li class="timeline-entry">
+              <p class="timeline-date">من أكتوبر ٢٠٢٣</p>
+              <div class="timeline-detail">
+                <h3 lang="en">Freelance</h3>
+                <p class="timeline-role">صانع محتوى وفيديوهات بالـAI</p>
+                <p>كتابة المحتوى والستوري بورد وإنتاج فيديوهات لبراندات، من الفكرة لحد التسليم.</p>
+              </div>
+            </li>
+        </ol>
       </div>
     </section>
+
+    <div id="ai">
+      <span id="expertise"></span>
+      <section class="section training-chapter" id="education" aria-labelledby="training-heading">
+        <div class="wrap training-layout">
+          <div class="training-copy">
+            <h2 id="training-heading">كورسات وتدريب الذكاء الاصطناعي</h2>
+            <p>بصمّم وبدرّس كورسات مدفوعة بالعربي من خلال أكاديمية <bdi lang="en">Smarter With AI</bdi>. بنتدرّب على البحث والكتابة والعروض وفيديوهات الـAI، بتاسكات تقدر تطبّقها في شغلك.</p>
+          </div>
+          <div class="training-paths">
+            <article class="training-path">
+              <h3>دبلومة AI لايف</h3>
+              <p>بتتعلّم مع مجموعة، وتشتغل على تاسكات، وتاخد فيدباك على تطبيقك.</p>
+              <a class="service-link" href="https://smarterwithaiacademy.com/live-diploma">شوف تفاصيل الدبلومة اللايف<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+            <article class="training-path">
+              <h3>دبلومة AI مسجّلة</h3>
+              <p>بتمشي على منهج مترتّب في الوقت اللي يناسبك، مع أمثلة وتطبيقات عملية.</p>
+              <a class="service-link" href="https://smarterwithaiacademy.com/recorded-diploma">شوف تفاصيل الدبلومة المسجّلة<span class="out-arrow" aria-hidden="true"></span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section consult-chapter" id="consultations" aria-labelledby="consult-heading">
+        <div class="wrap consult-layout">
+          <div class="consult-copy">
+            <h2 id="consult-heading">استشارات فردية في الذكاء الاصطناعي</h2>
+            <p>هات مهمة حقيقية من شغلك، ونمسكها سوا خطوة بخطوة عشان نطلع بطريقة شغل بالـAI تناسب احتياجك.</p>
+            <a class="button button-primary" href="https://smarterwithaiacademy.com/consultation">شوف تفاصيل الاستشارات<span class="out-arrow" aria-hidden="true"></span></a>
+          </div>
+          <div class="consult-examples">
+            <h3>ممكن نشتغل على إيه؟</h3>
+            <ul>
+            <li><h4>المحتوى والبحث</h4><p>من البحث والمصادر لحد المسودة أو السكريبت أو العرض.</p></li>
+            <li><h4>الأدوات وطريقة الشغل</h4><p>نختار الأدوات المناسبة ونرتّب خطوات تقدر تكررها.</p></li>
+            <li><h4>مساعد AI مخصص</h4><p>نظبط مساعد لمهمة محددة أو لمجموعة ملفات بتستخدمها.</p></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer" id="contact">
@@ -357,6 +470,6 @@
       </div>
     </div>
   </footer>
-  <script src="../script.js?v=portfolio-20261206" defer></script>
+  <script src="../script.js?v=portfolio-gallery-20261206" defer></script>
 </body>
 </html>
