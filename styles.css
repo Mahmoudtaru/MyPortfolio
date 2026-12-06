@@ -750,7 +750,7 @@ html[dir="rtl"] .hero-portrait::before { inset: 10px 10px -9px -9px; }
 
 .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-.experience-layout, .training-layout, .consult-layout {
+.experience-layout {
   display: grid;
   grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
   align-items: start;
@@ -791,58 +791,6 @@ html[dir="rtl"] .hero-portrait::before { inset: 10px 10px -9px -9px; }
 .timeline-role { margin-block-start: .19rem; color: var(--green); font-weight: 700; }
 .timeline-detail p:not(.timeline-role) { margin-block-start: .30rem; color: var(--muted); font-size: .88rem; }
 
-.training-chapter {
-  background: var(--stage);
-  color: var(--white);
-}
-
-.training-copy p, .consult-copy p { margin-block-start: .9rem; font-size: 1.04rem; }
-.training-copy p { color: var(--stage-text); }
-.training-paths {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .8rem;
-}
-
-.training-path {
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  gap: .75rem;
-  min-width: 0;
-  padding: clamp(1rem, 2.8vw, 1.7rem);
-  border: 1px solid #617967;
-  border-radius: 8px;
-  background: var(--stage-raised);
-}
-
-.training-path h3 { font-size: clamp(1.2rem, 2vw, 1.65rem); }
-.training-path p { color: var(--stage-text); }
-
-.service-link {
-  display: inline-flex;
-  align-items: center;
-  gap: .42rem;
-  min-height: 44px;
-  margin-block-start: auto;
-  color: var(--lime);
-  font-weight: 800;
-}
-
-.consult-chapter { background: #e7eee4; }
-.consult-copy p { color: var(--muted); }
-.consult-examples h3 { font-size: 1.31rem; }
-
-.consult-examples ul {
-  margin: .65rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.consult-examples li { padding-block: .72rem; border-block-start: 1px solid #b7c9b7; }
-.consult-examples h4 { margin: 0; font: 800 .98rem/1.35 var(--display-font); }
-.consult-examples p { margin-block-start: .26rem; color: var(--muted); }
-
 @media (max-width: 1000px) {
   .hero-layout { gap: 2.25rem; }
 
@@ -858,7 +806,7 @@ html[dir="rtl"] .hero-portrait::before { inset: 10px 10px -9px -9px; }
 
   .hero-portrait { width: 100%; }
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .experience-layout, .training-layout, .consult-layout { grid-template-columns: minmax(0, 1fr); }
+  .experience-layout { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 530px) {
@@ -869,7 +817,7 @@ html[dir="rtl"] .hero-portrait::before { inset: 10px 10px -9px -9px; }
   .showcase-intro { grid-template-columns: 56px minmax(0, 1fr); gap: .72rem; }
   .project-copy { padding: .72rem; }
   .project h4 { font-size: 1.05rem; }
-  .skill-grid, .training-paths { grid-template-columns: minmax(0, 1fr); }
+  .skill-grid { grid-template-columns: minmax(0, 1fr); }
   .timeline-entry { grid-template-columns: minmax(0, 1fr); gap: .23rem; }
 }
 
@@ -1037,22 +985,6 @@ html[dir="rtl"] .hero-portrait::before { inset: 10px 10px -9px -9px; }
   list-style: none;
 }
 .film-list .film-link { width: 100%; font-size: .82rem; }
-
-.training-path .service-link { align-self: center; color: var(--ink); }
-.training-path .service-link:hover { background: #eff6d5; }
-
-.role-scope { margin-block-start: 1.2rem; }
-.role-scope h3 { font-size: 1.12rem; letter-spacing: normal; }
-.role-scope ul { margin: .52rem 0 0; padding: 0; list-style: none; }
-.role-scope li {
-  display: grid;
-  gap: .16rem;
-  padding-block: .61rem;
-  border-block-start: 1px solid #9db19b;
-}
-.role-scope li span { color: var(--muted); font-size: .88rem; }
-.training-copy .role-scope li { border-color: #60786a; }
-.training-copy .role-scope span { color: var(--stage-text); }
 
 .video-dialog {
   width: min(50rem, calc(100% - 1.6rem));
@@ -1510,7 +1442,7 @@ html[dir="rtl"] .reel-progress span { transform-origin: right center; }
   .skill .skill-examples { font-size: .92rem; }
 
   .about { background: #edf1f3; --section-rule: #6b8b96; }
-  .experience-layout, .training-layout, .consult-layout { gap: 1.3rem; }
+  .experience-layout { gap: 1.3rem; }
   .timeline { padding-inline-start: .83rem; }
   .timeline-entry, .timeline-entry:last-child {
     grid-template-columns: minmax(0, 1fr);
@@ -1528,16 +1460,223 @@ html[dir="rtl"] .reel-progress span { transform-origin: right center; }
   .job-responsibilities { padding-inline-start: 1rem; font-size: .97rem; }
   .job-skills li { font-size: .83rem; }
 
-  .training-chapter { --section-rule: var(--lime); }
-  .training-paths { grid-template-columns: minmax(0, 1fr); }
-  .training-path { padding: 1.05rem; }
-  .training-path h3 { font-size: 1.3rem; }
-  .role-scope, .consult-examples { padding: .9rem 1rem; border: 1px solid #cabea8; border-radius: 9px; }
-  .role-scope li span { font-size: .97rem; }
-  .training-copy .role-scope { border-color: var(--stage-line); background: #172923; }
-
-  .consult-chapter { background: #eee2ce; --section-rule: #9b8055; }
-  .consult-copy .role-scope, .consult-examples { background: #fffaf0; }
-  .consult-copy .role-scope li, .consult-examples li { border-color: #ded2ba; }
   .site-footer { padding-block: 2.1rem 4rem; }
+}
+
+.training-chapter,
+.consult-chapter {
+  padding-block: clamp(3.2rem, 6vw, 5.7rem);
+}
+
+.training-chapter {
+  --section-rule: var(--lime);
+  background: linear-gradient(155deg, #21392e, #11221d 52%);
+  color: var(--white);
+}
+
+.training-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  align-items: end;
+  gap: 1rem clamp(1.4rem, 4vw, 5rem);
+  margin-block-end: clamp(1.45rem, 3vw, 2.5rem);
+}
+
+.training-intro p {
+  max-width: 48ch;
+  color: var(--stage-text);
+  font-size: clamp(1rem, 1.65vw, 1.15rem);
+}
+
+.training-paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.85rem, 2vw, 1.4rem);
+}
+
+.training-path {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: .7rem;
+  min-width: 0;
+  padding: clamp(1.25rem, 3.1vw, 2.45rem);
+  overflow: hidden;
+  border: 1px solid #f3fad36b;
+  border-radius: 1rem;
+  color: var(--ink);
+}
+
+.training-path-live { background: #ddeb9f; }
+.training-path-recorded { background: #e8efe5; }
+.training-path h3 { font-size: clamp(1.52rem, 3.4vw, 2.55rem); }
+.training-path p { max-width: 43ch; margin-block-end: .5rem; color: #31483c; }
+
+.course-mark {
+  position: absolute;
+  z-index: -1;
+  inset-block-start: -31%;
+  inset-inline-end: -9%;
+  display: grid;
+  place-items: center;
+  width: clamp(9rem, 21vw, 19rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.course-mark-live {
+  background: repeating-radial-gradient(circle, #48642c30 0 1px, transparent 2px 17px);
+}
+
+.course-mark-recorded {
+  inset-block-start: -29%;
+  border: 1px solid #375e4c2d;
+  box-shadow: 0 0 0 1.15rem #375e4c12, 0 0 0 2.3rem #375e4c0a;
+  background: #9fbaa04d;
+}
+
+.course-mark-recorded::before {
+  width: 27%;
+  aspect-ratio: 1;
+  background: #375e4c24;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  content: "";
+}
+
+.training-path .service-link {
+  margin-block-start: auto;
+  background: var(--stage);
+  color: var(--white);
+}
+
+.training-path .service-link:hover { background: var(--green-hover); }
+.training-path .service-link:focus-visible { outline-color: var(--green); }
+
+.training-method {
+  margin-block-start: clamp(1.6rem, 4vw, 2.75rem);
+  padding-block-start: clamp(1.15rem, 2.4vw, 1.75rem);
+  border-block-start: 1px solid #668173;
+}
+
+.training-method h3 { color: var(--lime); font-size: 1.28rem; }
+
+.training-method ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .9rem 1.6rem;
+  margin: .75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.training-method li { display: grid; align-content: start; gap: .28rem; }
+.training-method li span { color: var(--stage-text); font-size: .96rem; }
+
+.consult-chapter {
+  --section-rule: #8c7248;
+  background: #f2eadc;
+}
+
+.consult-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.03fr) minmax(0, .97fr);
+  align-items: center;
+  gap: 1.8rem clamp(1.6rem, 5vw, 4.75rem);
+}
+
+.consult-copy h2 { max-width: 17ch; }
+html[lang="ar"] .consult-copy h2 { max-width: 22ch; }
+
+.consult-intro {
+  max-width: 42ch;
+  margin-block-start: 1rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.6vw, 1.14rem);
+}
+
+.consult-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin: 1.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.consult-topics li {
+  padding: .32rem .68rem;
+  border: 1px solid #bfb29b;
+  border-radius: 1rem;
+  color: #564a34;
+  font-size: .91rem;
+  font-weight: 750;
+}
+
+.consult-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .68rem;
+  margin-block-start: 1.5rem;
+}
+
+.consult-action img {
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid #baad97;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+
+.consult-action .button { min-height: 3rem; }
+
+.consult-layout .role-scope {
+  padding: clamp(1.2rem, 3vw, 2.2rem);
+  border: 1px solid #d6cab5;
+  border-radius: 1rem;
+  background: #fffcf6;
+}
+
+.role-scope h3 { font-size: clamp(1.3rem, 2.2vw, 1.65rem); }
+.role-scope ol { margin: .95rem 0 0; padding: 0; list-style: none; counter-reset: session-step; }
+.role-scope li {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  gap: .2rem .72rem;
+  padding-block: .78rem;
+  border-block-start: 1px solid #e1d8c9;
+  counter-increment: session-step;
+}
+
+.role-scope li:last-child { padding-block-end: 0; }
+.role-scope li::before {
+  grid-row: span 2;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  width: 2.2rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #e3ebdc;
+  color: var(--green);
+  font-weight: 800;
+  content: counter(session-step);
+}
+
+.role-scope li span { grid-column: 2; color: var(--muted); font-size: .96rem; }
+
+@media (max-width: 720px) {
+  .training-intro,
+  .consult-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .training-paths, .training-method ul { grid-template-columns: minmax(0, 1fr); }
+  .training-path .service-link { align-self: stretch; }
+  .training-method li + li { padding-block-start: .7rem; border-block-start: 1px solid #66817380; }
+  .consult-action .button { flex: 1 1 auto; }
 }
