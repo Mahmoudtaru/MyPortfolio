@@ -130,6 +130,7 @@ const reelStory = document.querySelector('.reel-story');
 const reelStage = reelStory.querySelector('.reel-stage');
 const reelViewport = reelStory.querySelector('.reel-viewport');
 const reelTrack = reelViewport.querySelector('.reel-grid');
+const reelCover = reelTrack.querySelector('.reel-cover');
 const reelControls = reelStory.querySelector('.reel-controls');
 const reelPrev = reelControls.querySelector('[data-reel-prev]');
 const reelNext = reelControls.querySelector('[data-reel-next]');
@@ -137,6 +138,7 @@ const reelProgress = reelControls.querySelector('.reel-progress span');
 const timeline = document.querySelector('.timeline');
 const reelDirection = document.documentElement.dir === 'rtl' ? -1 : 1;
 const motionSpacing = 14;
+const reelScrollRatio = 1.25;
 let reelRange = 0;
 
 const clamp = (value, minimum, maximum) => Math.min(Math.max(value, minimum), maximum);
@@ -152,7 +154,10 @@ function updateReelControls() {
 
 function updatePortfolioMotion() {
   if (reelStory.classList.contains('is-pinned')) {
-    const target = clamp(scrollY - reelStart(), 0, reelRange);
+    const distance = scrollY - reelStart();
+    const target = clamp(distance / reelScrollRatio, 0, reelRange);
+    const entry = clamp(1 + distance / (innerHeight * .65), 0, 1);
+    reelStory.style.setProperty('--reel-entry-scale', .95 + entry * .05);
     if (Math.abs(getReelPosition() - target) > .5) {
       reelViewport.scrollLeft = reelDirection * target;
     }
@@ -171,12 +176,23 @@ function measureReelStory() {
   reelRange = Math.max(0, reelViewport.scrollWidth - reelViewport.clientWidth);
   reelControls.hidden = reelRange <= 1;
   const pinTop = header.offsetHeight + motionSpacing;
+  const stageRoom = innerHeight - pinTop - motionSpacing;
+  const canAnimate = wideMotion.matches && reelRange > 1;
+
+  if (canAnimate) {
+    const nonCoverHeight = reelStage.offsetHeight - reelCover.offsetHeight;
+    const coverLimit = Math.max(128, stageRoom - nonCoverHeight);
+    reelStory.style.setProperty('--reel-cover-limit', `${coverLimit}px`);
+  } else {
+    reelStory.style.removeProperty('--reel-cover-limit');
+  }
+
   const stageHeight = reelStage.offsetHeight;
-  const canPin = wideMotion.matches && reelRange > 1 && stageHeight + pinTop + motionSpacing < innerHeight;
+  const canPin = canAnimate && stageHeight <= stageRoom;
 
   reelStory.style.setProperty('--reel-top', `${pinTop}px`);
   reelStory.style.setProperty('--reel-stage-height', `${stageHeight}px`);
-  reelStory.style.setProperty('--reel-distance', `${reelRange}px`);
+  reelStory.style.setProperty('--reel-distance', `${reelRange * reelScrollRatio}px`);
   reelStory.classList.toggle('is-pinned', canPin);
   scheduleSectionUpdate();
 }
@@ -184,7 +200,7 @@ function measureReelStory() {
 function moveReels(position, behavior = reducedMotion.matches ? 'instant' : 'smooth') {
   const target = clamp(position, 0, reelRange);
   if (reelStory.classList.contains('is-pinned')) {
-    window.scrollTo({ top: reelStart() + target, behavior });
+    window.scrollTo({ top: reelStart() + target * reelScrollRatio, behavior });
   } else {
     reelViewport.scrollTo({ left: target * reelDirection, behavior });
   }
@@ -223,7 +239,7 @@ reelViewport.addEventListener('focusin', event => {
     ? bounds.left - viewport.left
     : Math.max(0, bounds.right - viewport.right);
   const target = getReelPosition() + adjustment * reelDirection;
-  if (Math.abs(clamp(scrollY - reelStart(), 0, reelRange) - target) > 1) {
+  if (Math.abs(clamp((scrollY - reelStart()) / reelScrollRatio, 0, reelRange) - target) > 1) {
     moveReels(target, 'instant');
   }
 });
@@ -245,7 +261,7 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   }, { threshold: .12 });
 
   document.documentElement.classList.add('motion-ready');
-  for (const item of document.querySelectorAll('[data-reveal], [data-reveal-title], [data-reveal-brands]')) {
+  for (const item of document.querySelectorAll('[data-reveal], [data-reveal-title], [data-reveal-brands], [data-reveal-step]')) {
     reveal.observe(item);
   }
 }
