@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="../styles.css?v=portfolio-project-filters-v1" rel="stylesheet"/>
+<link href="../styles.css?v=portfolio-cv-toggle-v1" rel="stylesheet"/>
 <!-- Structured Data (Schema.org Person) -->
 <script type="application/ld+json">
 {
@@ -558,6 +558,17 @@
             </li>
         </ol>
       </div>
+
+      <details class="wrap cv-disclosure" id="cv">
+        <summary>السيرة الذاتية</summary>
+        <div class="cv-disclosure-body">
+          <div class="cv-actions">
+            <a class="button button-primary" data-cv-download href="https://drive.usercontent.google.com/download?id=1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl&amp;export=download">حمّل الـCV</a>
+            <a class="button button-outline" data-cv-source href="https://drive.google.com/file/d/1P5O25Xbf8nx5w7szlgCJNz-SjJ8fEfJl/view?usp=sharing" target="_blank" rel="noopener noreferrer">افتح على Google Drive</a>
+          </div>
+          <div class="cv-inline-screen" data-cv-inline-title="السيرة الذاتية – محمود حرب"></div>
+        </div>
+      </details>
     </section>
 
     <div id="ai">
@@ -661,9 +672,10 @@
       <div class="video-actions">
         <a class="button button-light" data-video-original target="_blank" rel="noopener noreferrer">افتح على Google Drive</a>
         <a class="button button-file" data-video-project target="_blank" rel="noopener noreferrer" hidden>ملفات المشروع</a>
+        <a class="button button-file" data-cv-modal-download hidden>حمّل الـCV</a>
       </div>
     </div>
   </dialog>
-  <script src="../script.js?v=portfolio-project-filters-v1" defer></script>
+  <script src="../script.js?v=portfolio-cv-toggle-v1" defer></script>
 </body>
 </html>

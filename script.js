@@ -65,6 +65,10 @@ const videoScreen = player.querySelector('[data-video-screen]');
 const originalLink = player.querySelector('[data-video-original]');
 const projectLink = player.querySelector('[data-video-project]');
 const closeVideo = player.querySelector('[data-video-close]');
+const cvDisclosure = document.querySelector('.cv-disclosure');
+const inlineCv = cvDisclosure.querySelector('[data-cv-inline-title]');
+const cvDownload = player.querySelector('[data-cv-modal-download]');
+cvDownload.href = cvDisclosure.querySelector('[data-cv-download]').href;
 let opener;
 
 function getDrivePreview(href) {
@@ -74,6 +78,20 @@ function getDrivePreview(href) {
   const file = url.pathname.match(/^\/file\/d\/([A-Za-z0-9_-]+)\/view\/?$/);
   return file ? `https://drive.google.com/file/d/${file[1]}/preview` : null;
 }
+
+function createDriveFrame(preview, title) {
+  const iframe = document.createElement('iframe');
+  iframe.title = title;
+  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+  iframe.src = preview;
+  return iframe;
+}
+
+cvDisclosure.addEventListener('toggle', () => {
+  if (!cvDisclosure.open || inlineCv.firstChild) return;
+  const preview = getDrivePreview(cvDisclosure.querySelector('[data-cv-source]').href);
+  if (preview) inlineCv.append(createDriveFrame(preview, inlineCv.dataset.cvInlineTitle));
+});
 
 function openDrivePreview(event) {
   const link = event.currentTarget;
@@ -88,6 +106,7 @@ function openDrivePreview(event) {
   const title = cvTitle ?? link.dataset.videoTitle;
   const folder = link.closest('.project')?.querySelector('.project-files');
   player.classList.toggle('is-cv-preview', Boolean(cvTitle));
+  cvDownload.hidden = !cvTitle;
   videoTitle.textContent = title;
   originalLink.href = link.href;
   projectLink.hidden = !folder;
@@ -97,14 +116,11 @@ function openDrivePreview(event) {
     projectLink.removeAttribute('href');
   }
 
-  const iframe = document.createElement('iframe');
-  iframe.title = title;
+  const iframe = createDriveFrame(preview, title);
   if (!cvTitle) {
     iframe.allow = 'fullscreen; picture-in-picture; encrypted-media';
     iframe.allowFullscreen = true;
   }
-  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-  iframe.src = preview;
   videoScreen.replaceChildren(iframe);
 
   contactDock.open = false;
