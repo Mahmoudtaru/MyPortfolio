@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Mahmoud Harb | Content Creator, AI Instructor &amp; Consultant</title>
-<meta content="Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in content writing, research and AI video, and his paid courses and private consultations." name="description"/>
+<meta content="Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in research, content writing, storyboarding and AI prototyping, plus his courses and private consultations." name="description"/>
 <meta content="Mahmoud Harb" name="author"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://mahmoudtaru.github.io/MyPortfolio/" rel="canonical"/>
@@ -17,20 +17,20 @@
 <meta content="en_US" property="og:locale"/>
 <meta content="ar_EG" property="og:locale:alternate"/>
 <meta content="Mahmoud Harb | Content Creator, AI Instructor &amp; Consultant" property="og:title"/>
-<meta content="Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in content writing, research and AI video, and his paid courses and private consultations." property="og:description"/>
+<meta content="Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in research, content writing, storyboarding and AI prototyping, plus his courses and private consultations." property="og:description"/>
 <meta content="https://mahmoudtaru.github.io/MyPortfolio/" property="og:url"/>
 <meta content="https://mahmoudtaru.github.io/MyPortfolio/assets/mahmoud-harb.jpg" property="og:image"/>
 <meta content="Mahmoud Harb — Content Creator, AI Instructor and Consultant" property="og:image:alt"/>
 <!-- Twitter / X -->
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Mahmoud Harb | Content Creator, AI Instructor &amp; Consultant" name="twitter:title"/>
-<meta content="Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in content writing, research and AI video, and his paid courses and private consultations." name="twitter:description"/>
+<meta content="Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in research, content writing, storyboarding and AI prototyping, plus his courses and private consultations." name="twitter:description"/>
 <meta content="https://mahmoudtaru.github.io/MyPortfolio/assets/mahmoud-harb.jpg" name="twitter:image"/>
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="styles.css?v=portfolio-cv-preview-v1" rel="stylesheet"/>
+<link href="styles.css?v=portfolio-project-filters-v1" rel="stylesheet"/>
 <!-- Structured Data (Schema.org Person) -->
 <script type="application/ld+json">
 {
@@ -39,7 +39,7 @@
   "name": "Mahmoud Harb",
   "alternateName": "Dr. Mahmoud Harb",
   "jobTitle": "Content Creator, AI Instructor & Consultant",
-  "description": "Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in content writing, research and AI video, and his paid courses and private consultations.",
+  "description": "Mahmoud Harb is a content creator, AI instructor and consultant. Explore his work in research, content writing, storyboarding and AI prototyping, plus his courses and private consultations.",
   "url": "https://mahmoudtaru.github.io/MyPortfolio/",
   "image": "https://mahmoudtaru.github.io/MyPortfolio/assets/mahmoud-harb.jpg",
   "alumniOf": {
@@ -107,7 +107,7 @@
         <div class="hero-copy">
           <h1 id="name">Mahmoud Harb</h1>
           <p class="professional-title"><strong>Content Creator</strong><span>AI Instructor &amp; Consultant</span></p>
-          <p class="hero-description">I research the subject, develop the concept and write the script for videos I produce with AI. I also write articles, teach practical AI and offer one-to-one consulting.</p>
+          <p class="hero-description">I research the subject and audience, develop content ideas and write articles and scripts. I also create storyboards and AI prototypes, teach practical AI and offer one-to-one consulting.</p>
           <div class="actions">
             <a class="button button-primary" href="#work">See my work</a>
             <a class="button button-outline" href="#contact">Let’s talk</a>
@@ -136,16 +136,23 @@
 
     <section class="section work" id="work" aria-labelledby="work-heading">
       <div class="wrap work-intro">
-        <h2 id="work-heading" data-reveal-title>My Work</h2>
+        <h2 id="work-heading" data-reveal-title>Featured Projects</h2>
         <p data-reveal>I find the story in a product or a complex medical topic and turn it into something people can watch and understand.</p>
+        <div class="work-filters" role="group" aria-label="Filter projects by category" hidden>
+          <button class="button button-outline" type="button" data-work-filter="all" aria-pressed="true">All</button>
+          <button class="button button-outline" type="button" data-work-filter="healthcare" aria-pressed="false">Healthcare</button>
+          <button class="button button-outline" type="button" data-work-filter="beauty" aria-pressed="false">Beauty</button>
+          <button class="button button-outline" type="button" data-work-filter="fashion" aria-pressed="false">Fashion</button>
+          <button class="button button-outline" type="button" data-work-filter="logistics" aria-pressed="false">Logistics</button>
+        </div>
       </div>
 
-      <article class="reel-showcase" id="shiny-white">
+      <article class="reel-showcase" id="shiny-white" data-work-category="healthcare">
         <div class="wrap showcase-intro">
           <img src="assets/work/shiny-white.webp" alt="" width="240" height="169" loading="lazy">
           <div>
             <h3 data-reveal-title>Medical storytelling at Shiny White</h3>
-            <p data-reveal>I turned complex dental cases into stories people could follow. My role varied by reel, from shaping the story and writing the script to producing the full video.</p>
+            <p data-reveal>I turned complex dental cases into stories people could follow. My role varied by reel and included shaping the story, writing the script and developing visuals.</p>
           </div>
         </div>
         <div class="reel-story">
@@ -246,7 +253,7 @@
       <div class="wrap">
         <h3 class="project-heading" data-reveal-title>Brand projects</h3>
         <div class="project-grid">
-          <article data-reveal class="project" id="glossa">
+          <article data-reveal class="project" id="glossa" data-work-category="healthcare">
             <a class="project-cover" data-video-title="Glossa" href="https://drive.google.com/file/d/1laVNaLtO4bc62RuRtVLjo7PbvvS7RuDC/view" target="_blank" rel="noopener noreferrer" aria-label="Watch the video — Glossa">
               <img src="assets/work/glossa.webp" alt="" width="560" height="392" loading="lazy">
               <span class="project-play" aria-hidden="true"></span>
@@ -282,7 +289,7 @@
               </div>
             </div>
           </article>
-          <article data-reveal class="project" id="akka">
+          <article data-reveal class="project" id="akka" data-work-category="beauty">
             <a class="project-cover" data-video-title="AKKA" href="https://drive.google.com/file/d/1popRYBUgJmd5uhpHAIbgFGKmqRkXtl2V/view" target="_blank" rel="noopener noreferrer" aria-label="Watch the video — AKKA">
               <img src="assets/work/akka.webp" alt="" width="560" height="392" loading="lazy">
               <span class="project-play" aria-hidden="true"></span>
@@ -319,7 +326,7 @@
               </div>
             </div>
           </article>
-          <article data-reveal class="project" id="doys">
+          <article data-reveal class="project" id="doys" data-work-category="beauty">
             <a class="project-cover" data-video-title="DOYS" href="https://drive.google.com/file/d/1ZU0YxYmcEcV5Gf4jjzhpWnXZRBxmnlLJ/view" target="_blank" rel="noopener noreferrer" aria-label="Watch the video — DOYS">
               <img src="assets/work/doys.webp" alt="" width="560" height="392" loading="lazy">
               <span class="project-play" aria-hidden="true"></span>
@@ -350,7 +357,7 @@
               </div>
             </div>
           </article>
-          <article data-reveal class="project" id="ikaf">
+          <article data-reveal class="project" id="ikaf" data-work-category="fashion">
             <a class="project-cover" data-video-title="IKAF" href="https://drive.google.com/file/d/1-iJ_PkhmT6dbXJtiJoaEq3teCLkRv0CF/view" target="_blank" rel="noopener noreferrer" aria-label="Watch the video — IKAF">
               <img src="assets/work/ikaf.webp" alt="" width="560" height="392" loading="lazy">
               <span class="project-play" aria-hidden="true"></span>
@@ -382,7 +389,7 @@
               </div>
             </div>
           </article>
-          <article data-reveal class="project" id="vessel-globe">
+          <article data-reveal class="project" id="vessel-globe" data-work-category="logistics">
             <a class="project-cover" data-video-title="Vessel Globe" href="https://drive.google.com/file/d/1NvZGKfn_UsLbMStkiCZSVcwWAz4bBumJ/view" target="_blank" rel="noopener noreferrer" aria-label="Watch the video — Vessel Globe">
               <img src="assets/work/vessel-globe.webp" alt="" width="560" height="392" loading="lazy">
               <span class="project-play" aria-hidden="true"></span>
@@ -416,8 +423,8 @@
         <h2 id="services-heading" data-reveal-title>Services</h2>
         <div class="service-grid">
           <article class="service-card" data-reveal>
-            <h3>Content &amp; video production</h3>
-            <p>I study the brand, audience and competitors, then develop the concept and script, produce the clips and AI voiceover, and edit the video.</p>
+            <h3>Content creation</h3>
+            <p>I study the brand, audience and competitors to develop content ideas, scripts and storyboards. I use AI to prototype concepts so the team can see how they could work.</p>
             <a class="button button-outline" href="#contact">Discuss a content project</a>
           </article>
           <article class="service-card" data-reveal>
@@ -449,14 +456,14 @@
             <p class="skill-examples">Articles, web copy, social posts and scripts</p>
           </article>
           <article class="skill" data-reveal>
-            <h3>Research &amp; fact-checking</h3>
-            <p>Research the audience and topic, compare sources and turn technical material into a brief or a clear explanation.</p>
+            <h3>Research</h3>
+            <p>Research the market, audience, competitors and topic to find the angle and write a useful content brief.</p>
             <p class="skill-examples">Research briefs and source notes</p>
           </article>
           <article class="skill" data-reveal>
-            <h3>Creative video production</h3>
-            <p>I storyboard the script and make character sheets to keep the cast consistent. I generate each clip and a natural-sounding AI voiceover, then assemble the final edit.</p>
-            <p class="skill-examples">Product films, explainers and visual inserts</p>
+            <h3>Storyboarding &amp; prototyping</h3>
+            <p>Map the key shots, prepare character sheets when the story needs them, and build an AI prototype to test the visual direction before production.</p>
+            <p class="skill-examples">Storyboard frames, character sheets and prototype clips</p>
           </article>
           <article class="skill" data-reveal>
             <h3>Content strategy &amp; planning</h3>
@@ -516,10 +523,10 @@
                 <h4 class="job-scope-label">Responsibilities</h4>
                 <ul class="job-responsibilities" role="list">
                   <li>Research dental cases and write stories, scripts and captions for short-form videos.</li>
-                  <li>Develop AI visuals and produce selected videos from storyboard to final edit.</li>
+                  <li>Develop visual ideas, storyboards and AI scenes for selected videos.</li>
                 </ul>
                 <h4 class="job-scope-label">Skills</h4>
-                <ul class="job-skills"><li>Medical storytelling</li><li>Copywriting</li><li>AI video production</li></ul>
+                <ul class="job-skills"><li>Medical storytelling</li><li>Copywriting</li><li>Visual development</li></ul>
               </div>
             </li>
             <li class="timeline-entry" data-reveal data-reveal-step>
@@ -540,14 +547,14 @@
               <p class="timeline-date">From Oct 2023</p>
               <div class="timeline-detail">
                 <h3 lang="en" data-reveal-title>Freelance</h3>
-                <p class="timeline-role">Content Creator &amp; Video Producer</p>
+                <p class="timeline-role">Content Creator</p>
                 <h4 class="job-scope-label">Responsibilities</h4>
                 <ul class="job-responsibilities" role="list">
                   <li>Research the topic, brand, audience and competitors to find the right angle, then develop the concept and script.</li>
-                  <li>Prepare storyboards and character sheets, generate the individual clips and voiceover with AI, then assemble and edit the final video.</li>
+                  <li>Prepare storyboards, character sheets and AI prototypes to test how the concept works on screen.</li>
                 </ul>
                 <h4 class="job-scope-label">Skills</h4>
-                <ul class="job-skills"><li>Creative direction</li><li>AI video</li><li>Storyboarding and editing</li></ul>
+                <ul class="job-skills"><li>Creative concepts</li><li>Scriptwriting</li><li>Storyboarding and prototyping</li></ul>
               </div>
             </li>
         </ol>
@@ -658,6 +665,6 @@
       </div>
     </div>
   </dialog>
-  <script src="script.js?v=portfolio-cv-preview-v1" defer></script>
+  <script src="script.js?v=portfolio-project-filters-v1" defer></script>
 </body>
 </html>

@@ -339,6 +339,20 @@ html[lang="ar"] .proof dt { letter-spacing: normal; }
 .work-intro h2 { margin-block-end: .85rem; }
 .work-intro p { max-width: 58ch; margin-inline: auto; color: var(--muted); font-size: clamp(1rem, 1.7vw, 1.17rem); }
 
+.work-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .55rem;
+  margin-block-start: 1.35rem;
+}
+
+.work-filters .button { padding-inline: 1rem; border-radius: 2rem; font-size: .92rem; }
+.work-filters .button[aria-pressed="true"] { border-color: var(--green); background: var(--green); color: var(--white); }
+.work-filters[hidden], .work [data-work-category][hidden] { display: none; }
+.project-grid.is-filtered { display: flex; flex-wrap: wrap; justify-content: center; }
+.project-grid.is-filtered > .project { flex: 1 1 19rem; max-width: 23rem; }
+
 .project-heading {
   margin-block: 2.15rem 1.05rem;
   font-size: clamp(1.5rem, 3.2vw, 2rem);
@@ -877,6 +891,11 @@ html[dir="rtl"] .hero-portrait::before { inset: 10px 10px -9px -9px; }
 .contact-trigger svg { width: 25px; height: 25px; }
 .contact-trigger svg:last-child, .contact-dock[open] .contact-trigger svg:first-child { display: none; }
 .contact-dock[open] .contact-trigger svg:last-child { display: block; }
+
+@media (min-width: 768px) {
+  .contact-trigger { width: 64px; height: 64px; }
+  .contact-trigger svg { width: 31px; height: 31px; }
+}
 
 .contact-panel {
   position: absolute;

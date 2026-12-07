@@ -257,6 +257,29 @@ wideMotion.addEventListener('change', measureReelStory);
 window.addEventListener('resize', measureReelStory);
 measureReelStory();
 
+const workFilters = document.querySelector('.work-filters');
+const workFilterButtons = [...workFilters.querySelectorAll('[data-work-filter]')];
+const featuredProjects = document.querySelectorAll('[data-work-category]');
+const projectGrid = document.querySelector('.project-grid');
+
+for (const button of workFilterButtons) {
+  button.addEventListener('click', () => {
+    const { workFilter } = button.dataset;
+    const showAll = workFilter === 'all';
+
+    for (const option of workFilterButtons) {
+      option.setAttribute('aria-pressed', String(option === button));
+    }
+    for (const project of featuredProjects) {
+      project.hidden = !showAll && project.dataset.workCategory !== workFilter;
+    }
+
+    projectGrid.classList.toggle('is-filtered', !showAll);
+    measureReelStory();
+  });
+}
+workFilters.hidden = false;
+
 if ('IntersectionObserver' in window && !reducedMotion.matches) {
   const reveal = new IntersectionObserver(entries => {
     for (const entry of entries) {
