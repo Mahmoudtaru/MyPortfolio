@@ -451,7 +451,7 @@ html[lang="ar"] .proof dt { letter-spacing: normal; }
   font-weight: 800;
 }
 
-.work-role ul {
+.work-role :is(ul, .work-role-copy) {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1512,7 +1512,7 @@ html[dir="rtl"] .reel-progress span { transform-origin: right center; }
   .project-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .project-copy, .reel-info { padding: 1.12rem; }
   .project h4, .reel-info h4 { font-size: 1.28rem; }
-  .project-type, .work-role ul, .work-role .work-role-label, .reel-info > p {
+  .project-type, .work-role :is(ul, .work-role-copy, .work-role-label), .reel-info > p {
     font-size: 1rem;
     line-height: 1.65;
   }
